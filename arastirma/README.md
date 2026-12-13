@@ -137,211 +137,211 @@ Puanlar **ön puandır**. Çoğu sanatçıda piyasa ve koleksiyon verisi henüz 
 | 123 | [Hüsamettin Koçan](sanatcilar/husamettin-kocan.md) | 1946, Bayburt [1] | **30** | (IV · Gelişen) ön puan | %47 | 10 | 6 | 8 | 6 | 0 |
 | 124 | [Elvan Alpay](sanatcilar/elvan-alpay.md) | 1968, Ankara [1] | **30** | (IV · Gelişen) ön puan | %47 | 11 | 17 | 2 | 0 | 0 |
 | 125 | [Tomur Atagök](sanatcilar/tomur-atagok.md) | 1939 [1], [2] – 2025 [2] | **30** | (IV · Gelişen) ön puan | %47 | 11 | 5 | 7 | 7 | 0 |
-| 126 | [Fikret Otyam](sanatcilar/fikret-otyam.md) | 19 Aralık 1926, Aksaray [1][2] – 9 Ağustos 2015, Antalya [1][2] | **29** | (IV · Gelişen) ön puan | %47 | 8 | 8 | 2 | 7 | 4 |
-| 127 | [Cihat Burak](sanatcilar/cihat-burak.md) | 1915, İstanbul [1] – 3 Mart 1994 [1] | **29** | (IV · Gelişen) ön puan | %40 | 10 | 8 | 4 | 4 | 3 |
-| 128 | [Güngör Taner](sanatcilar/gungor-taner.md) | 1941, İstanbul [1][2] | **29** | (IV · Gelişen) ön puan | %47 | 12 | 5 | 9 | 0 | 3 |
-| 129 | [Şükriye Dikmen](sanatcilar/sukriye-dikmen.md) | 1918, İstanbul (Büyükada) [1][2] – 16 Eylül 2000, İstanbul [1][2] | **29** | (IV · Gelişen) ön puan | %40 | 12 | 14 | 0 | 3 | 0 |
-| 130 | [Yüksel Arslan](sanatcilar/yuksel-arslan.md) | 1933, İstanbul [1][2] – 2017, Paris [2][3] | **29** | (IV · Gelişen) ön puan | %27 | 0 | 25 | 4 | 0 | 0 |
-| 131 | [Yalçın Gökçebağ](sanatcilar/yalcin-gokcebag.md) | 1944, Ortaköy, Denizli [1] | **29** | (IV · Gelişen) ön puan | %33 | 11 | 10 | 5 | 0 | 3 |
-| 132 | [Gencay Kasapçı](sanatcilar/gencay-kasapci.md) | 1933, Ankara [1] – Eksik (Erimtan Müzesi vefatından sonra açılan ilk kapsamlı sergi diyor) [2] | **29** | (IV · Gelişen) ön puan | %33 | 12 | 12 | 5 | 0 | 0 |
-| 133 | [Nüzhet Kutluğ](sanatcilar/nuzhet-kutlug.md) | 1932, Konya [1] | **29** | (IV · Gelişen) ön puan | %40 | 14 | 10 | 5 | 0 | 0 |
-| 134 | [Devabil Kara](sanatcilar/devabil-kara.md) | 1962, Şenkaya, Erzurum [1], [2] | **29** | (IV · Gelişen) ön puan | %47 | 13 | 5 | 11 | 0 | 0 |
-| 135 | [Mahir Tomruk](sanatcilar/mahir-tomruk.md) | eksik – 9 Şubat 1949 [7] | **29** | (IV · Gelişen) ön puan | %47 | 13 | 2 | 7 | 7 | 0 |
-| 136 | [Eren Eyüboğlu](sanatcilar/eren-eyuboglu.md) | Çelişkili: 1913 (KTB [1]) ve 1907 (İstanbul Modern, VIAF [2]); Romanya. Belirleyici kaynak 1988 ölüm haberleri – 1988 [1] | **28** | (IV · Gelişen) ön puan | %40 | 11 | 9 | 5 | 0 | 3 |
-| 137 | [Medine İrak](sanatcilar/medine-irak.md) | 1983 [1] | **28** | (IV · Gelişen) ön puan | %53 | 12 | 11 | 2 | 0 | 3 |
-| 138 | [Seyyit Bozdoğan](sanatcilar/seyyit-bozdogan.md) | 1941, Kozan | **28** | (IV · Gelişen) ön puan | %53 | 15 | 7 | 2 | 1 | 3 |
-| 139 | [Leyla Gamsız (Sarptürk)](sanatcilar/leyla-gamsiz.md) | 1921, İstanbul [2] – 13 Temmuz 2010, İstanbul [1] | **28** | (IV · Gelişen) ön puan | %47 | 7 | 4 | 8 | 5 | 4 |
-| 140 | [Ali Teoman Germaner (Aloş)](sanatcilar/ali-teoman-germaner.md) | 1934, İstanbul [1] | **28** | (IV · Gelişen) ön puan | %33 | 15 | 6 | 7 | 0 | 0 |
-| 141 | [Alp Tamer Ulukılıç](sanatcilar/alp-tamer-ulukilic.md) | 1957, Bitlis Mutki [1], [2] | **28** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 5 | 5 | 0 |
-| 142 | [Hüseyin Yüce](sanatcilar/huseyin-yuce.md) | 1928, Kütahya, Güveççi köyü; yıl kaynaklarda ayrışıyor [2], [3] – 7 Şubat 2015, Kütahya; Güveççi’de toprağa verildi [2], [3] | **28** | (IV · Gelişen) ön puan | %47 | 0 | 13 | 3 | 9 | 3 |
-| 143 | [Yusuf Taktak](sanatcilar/yusuf-taktak.md) | 1951, Bolvadin [1], [2], [3] | **28** | (IV · Gelişen) ön puan | %47 | 11 | 8 | 0 | 9 | 0 |
-| 144 | [Ramiz Aydın](sanatcilar/ramiz-aydin.md) | 1937, Espiye (Giresun) – 2023 | **28** | (IV · Gelişen) ön puan | %47 | 10 | 8 | 5 | 0 | 5 |
-| 145 | [Ruzin Gerçin](sanatcilar/ruzin-gercin.md) | 1929 [1] – 2011 [1] | **27** | (IV · Gelişen) ön puan | %53 | 7 | 7 | 7 | 6 | 0 |
-| 146 | [Belkıs Mustafa](sanatcilar/belkis-mustafa.md) | 1896 ya da 1898, İstanbul; yıl kaynaklarda ayrışıyor [1], [2], [3] – 29 Ocak 1925, Berlin [1], [2], [3] | **27** | (IV · Gelişen) ön puan | %40 | 11 | 7 | 0 | 9 | 0 |
-| 147 | [Yavuz Tanyeli](sanatcilar/yavuz-tanyeli.md) | 1950, Trabzon | **26** | (IV · Gelişen) ön puan | %40 | 0 | 12 | 4 | 4 | 6 |
-| 148 | [Mustafa Pilevneli](sanatcilar/mustafa-pilevneli.md) | 1940, İstanbul | **26** | (IV · Gelişen) ön puan | %47 | 13 | 8 | 1 | 0 | 4 |
-| 149 | [Mustafa Pancar](sanatcilar/mustafa-pancar.md) | 1964, İstanbul – 4 Şubat 2026 (Londra; yer yalnız Vikipedi'de, kaynaksız) | **26** | (IV · Gelişen) ön puan | %40 | 8 | 9 | 4 | 2 | 3 |
-| 150 | [Kemal Önsoy](sanatcilar/kemal-onsoy.md) | 1954, Eğridir [1] | **26** | (IV · Gelişen) ön puan | %33 | 6 | 10 | 7 | 0 | 3 |
-| 151 | [Murat Akagündüz](sanatcilar/murat-akagunduz.md) | 1970, İzmit [1] | **26** | (IV · Gelişen) ön puan | %33 | 8 | 14 | 0 | 4 | 0 |
-| 152 | [Feyhaman Duran](sanatcilar/feyhaman-duran.md) | 1886, Kadıköy, İstanbul [1][2] – 1970 [1][2] | **26** | (IV · Gelişen) ön puan | %40 | 7 | 3 | 10 | 6 | 0 |
-| 153 | [Melahat Ekinci](sanatcilar/melahat-ekinci.md) | 1913 [1] – 1971 [1] | **26** | (IV · Gelişen) ön puan | %40 | 8 | 5 | 8 | 5 | 0 |
-| 154 | [Serdar Leblebici](sanatcilar/serdar-leblebici.md) | 1961, İzmir [1], [2] | **26** | (IV · Gelişen) ön puan | %53 | 7 | 14 | 1 | 1 | 3 |
-| 155 | [Turgut Uzunömeroğlu](sanatcilar/turgut-uzunomeroglu.md) | 1934, Görele [1], [2] – 2009 [2] | **26** | (IV · Gelişen) ön puan | %47 | 6 | 6 | 7 | 2 | 5 |
-| 156 | [Akdoğan Topaçlıoğlu](sanatcilar/akdogan-topaclioglu.md) | 1959, Ankara [1], [2] | **26** | (IV · Gelişen) ön puan | %53 | 6 | 7 | 7 | 3 | 3 |
-| 157 | [Yiğit Altıparmakoğulları](sanatcilar/yigit-altiparmakogullari.md) | 1977, Bursa [1], [7] | **26** | (IV · Gelişen) ön puan | %53 | 11 | 8 | 3 | 1 | 3 |
-| 158 | [Diyarbakırlı Tahsin](sanatcilar/diyarbakirli-tahsin.md) | Diyarbakır; yıl eksik [1], [2] – 1937; bir galeri metni 1931 verir [6] | **26** | (IV · Gelişen) ön puan | %47 | 4 | 6 | 7 | 9 | 0 |
-| 159 | [Hasan Rıza](sanatcilar/hasan-riza.md) | 1858 ya da 1860 (kaynaklar ayrışıyor), İstanbul [1], [2], [3] – 1913, Edirne [1], [3], [4] | **26** | (IV · Gelişen) ön puan | %40 | 9 | 0 | 6 | 11 | 0 |
-| 160 | [Nedim Günsür](sanatcilar/nedim-gunsur.md) | 1924, Ayvalık [1] – 1994, İzmir [1] | **25** | (IV · Gelişen) ön puan | %33 | 13 | 0 | 6 | 6 | 0 |
-| 161 | [Edip Hakkı Köseoğlu](sanatcilar/edip-hakki-koseoglu.md) | 1904, İstanbul [1] – 1990 [1] | **25** | (IV · Gelişen) ön puan | %40 | 13 | 0 | 3 | 6 | 3 |
-| 162 | [Fevzi Karakoç](sanatcilar/fevzi-karakoc.md) | 1947, Çankırı [1][2] | **25** | (IV · Gelişen) ön puan | %47 | 13 | 4 | 5 | 0 | 3 |
-| 163 | [Selma Gürbüz](sanatcilar/selma-gurbuz.md) | 1960, İstanbul [1] – eksik (2021 yılı yalnız Artam sayfasında; teyide muhtaç) | **25** | (IV · Gelişen) ön puan | %33 | 9 | 11 | 0 | 5 | 0 |
-| 164 | [Zeki Kocamemi](sanatcilar/zeki-kocamemi.md) | 1900, İstanbul (Fatih) [1] – 1959 [1] | **25** | (IV · Gelişen) ön puan | %33 | 15 | 0 | 4 | 6 | 0 |
-| 165 | [Saim Özeren](sanatcilar/saim-ozeren.md) | 1900 [1] – 1964, İstanbul [1] | **25** | (IV · Gelişen) ön puan | %40 | 8 | 7 | 0 | 10 | 0 |
-| 166 | [Utku Varlık](sanatcilar/utku-varlik.md) | 1942, Bolu [1] | **25** | (IV · Gelişen) ön puan | %40 | 12 | 3 | 4 | 3 | 3 |
-| 167 | [Erol Akyavaş](sanatcilar/erol-akyavas.md) | 1932, Ankara [1] – 1999 [1] | **25** | (IV · Gelişen) ön puan | %33 | 8 | 8 | 4 | 5 | 0 |
-| 168 | [Kezban Arca Batıbeki](sanatcilar/kezban-arca-batibeki.md) | 1956, İstanbul [1] | **25** | (IV · Gelişen) ön puan | %33 | 8 | 14 | 3 | 0 | 0 |
-| 169 | [Erdoğan Zümrütoğlu](sanatcilar/erdogan-zumrutoglu.md) | 1970, Konya [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 8 | 11 | 4 | 2 | 0 |
-| 170 | [Emel Şahinkaya (Günsür)](sanatcilar/emel-sahinkaya-gunsur.md) | 1957, İstanbul [1], [2] – 2019 [2] | **25** | (IV · Gelişen) ön puan | %47 | 8 | 7 | 1 | 6 | 3 |
-| 171 | [Funda İyce Tuncel](sanatcilar/funda-iyce-tuncel.md) | 1968, Ankara [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 6 | 10 | 0 | 6 | 3 |
-| 172 | [Mehmet Ali Laga](sanatcilar/mehmet-ali-laga.md) | 1878, Trablusgarp [1], [2] – Eylül 1947 (büyük olasılıkla 1 Eylül), İstanbul [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 5 | 8 | 1 | 11 | 0 |
-| 173 | [Agop Arad](sanatcilar/agop-arad.md) | 1913, Eskişehir [1], [2], [3] – 1990; bir kaynak 4 Ekim 1990 verir [1], [2] | **25** | (IV · Gelişen) ön puan | %40 | 7 | 10 | 1 | 7 | 0 |
-| 174 | [Ömer Adil](sanatcilar/omer-adil.md) | eksik – eksik | **25** | (IV · Gelişen) ön puan | %47 | 11 | 3 | 5 | 6 | 0 |
-| 175 | [Dinçer Erimez](sanatcilar/dincer-erimez.md) | 1932, İstanbul [1] – eksik | **24** | (IV · Gelişen) ön puan | %53 | 14 | 3 | 0 | 3 | 4 |
-| 176 | [Seçkin Pirim](sanatcilar/seckin-pirim.md) | 1977, Ankara [1], [2] | **24** | (IV · Gelişen) ön puan | %40 | 8 | 11 | 1 | 4 | 0 |
-| 177 | [Hamza İnanç](sanatcilar/hamza-inanc.md) | 1930, Ladik (Samsun) [1], [2] – 2020, İstanbul [1], [2] | **24** | (IV · Gelişen) ön puan | %53 | 11 | 4 | 3 | 6 | 0 |
-| 178 | [Mehmet Yücetürk](sanatcilar/mehmet-yuceturk.md) | 1912, Bolu [1] – Ocak 1992, Bolu [1] | **24** | (IV · Gelişen) ön puan | %47 | 7 | 8 | 2 | 7 | 0 |
-| 179 | [Fethi Arda](sanatcilar/fethi-arda.md) | 1934, Elazığ [1] – eksik | **24** | (IV · Gelişen) ön puan | %40 | 6 | 8 | 3 | 7 | 0 |
-| 180 | [Mahmut Karatoprak](sanatcilar/mahmut-karatoprak.md) | 1953, Kayseri [1] | **23** | (IV · Gelişen) ön puan | %47 | 11 | 2 | 5 | 0 | 5 |
-| 181 | [Halil Dikmen](sanatcilar/halil-dikmen.md) | 1906, İstanbul [1] – 1964 [1] | **23** | (IV · Gelişen) ön puan | %33 | 14 | 0 | 3 | 6 | 0 |
-| 182 | [Adem Genç](sanatcilar/adem-genc.md) | 1944, Ardeşen (Rize) [1] | **23** | (IV · Gelişen) ön puan | %40 | 14 | 3 | 2 | 0 | 4 |
-| 183 | [Hakan Esmer](sanatcilar/hakan-esmer.md) | 1973, Trabzon [1] | **23** | (IV · Gelişen) ön puan | %47 | 1 | 12 | 4 | 0 | 6 |
-| 184 | [Selim Altan](sanatcilar/selim-altan.md) | 1959, İstanbul | **23** | (IV · Gelişen) ön puan | %40 | 8 | 9 | 2 | 1 | 3 |
-| 185 | [Muzaffer Akyol](sanatcilar/muzaffer-akyol.md) | 1945, Trabzon (Divranoz/Gölçayır köyü) [1][2] | **23** | (IV · Gelişen) ön puan | %40 | 9 | 9 | 0 | 0 | 5 |
-| 186 | [Orhan Taylan](sanatcilar/orhan-taylan.md) | 1941, Samsun [1][2] – 2023, İstanbul [2][3] | **23** | (IV · Gelişen) ön puan | %40 | 4 | 9 | 3 | 7 | 0 |
-| 187 | [Barış Sarıbaş](sanatcilar/baris-saribas.md) | 1979, İzmir [1] | **23** | (IV · Gelişen) ön puan | %27 | 8 | 12 | 3 | 0 | 0 |
-| 188 | [Ekrem Kutlu](sanatcilar/ekrem-kutlu.md) | 1974, Akçaabat (Trabzon) [1], [2], [3] | **23** | (IV · Gelişen) ön puan | %53 | 7 | 8 | 0 | 5 | 3 |
-| 189 | [Neslihan Özgenç](sanatcilar/neslihan-ozgenc.md) | 1976, Trabzon [1], [3] | **23** | (IV · Gelişen) ön puan | %47 | 10 | 9 | 0 | 1 | 3 |
-| 190 | [Nihat Kahraman](sanatcilar/nihat-kahraman.md) | 1951, Denizli [1], [2] – eksik | **23** | (IV · Gelişen) ön puan | %53 | 12 | 4 | 4 | 3 | 0 |
-| 191 | [Coşkun Sami](sanatcilar/coskun-sami.md) | 1973, Silistre (Bulgaristan) | **23** | (IV · Gelişen) ön puan | %33 | 10 | 10 | 0 | 0 | 3 |
-| 192 | [Şeref Akdik](sanatcilar/seref-akdik.md) | 1899, İstanbul [1] – 1972 [1] | **22** | (IV · Gelişen) ön puan | %27 | 15 | 0 | 0 | 7 | 0 |
-| 193 | [Nurullah Berk](sanatcilar/nurullah-berk.md) | 1906, İstanbul [1] – 1982 [1] | **22** | (IV · Gelişen) ön puan | %33 | 15 | 0 | 1 | 6 | 0 |
-| 194 | [Mustafa Esirkuş](sanatcilar/mustafa-esirkus.md) | 1921 (teyide muhtaç; yalnız Artam listesinde) – 1989 (teyide muhtaç; yalnız Artam listesinde) | **22** | (IV · Gelişen) ön puan | %27 | 8 | 2 | 7 | 5 | 0 |
-| 195 | [Hoca Ali Rıza](sanatcilar/hoca-ali-riza.md) | 1858, Üsküdar [1] – 1930 [1] | **22** | (IV · Gelişen) ön puan | %33 | 9 | 1 | 7 | 5 | 0 |
-| 196 | [Ergin İnan](sanatcilar/ergin-inan.md) | 1943, Malatya (yalnız fuar sayfasında; teyide muhtaç) | **22** | (IV · Gelişen) ön puan | %33 | 7 | 3 | 7 | 0 | 5 |
-| 197 | [Alaettin Aksoy](sanatcilar/alaettin-aksoy.md) | 1942, Trabzon [1] | **22** | (IV · Gelişen) ön puan | %33 | 14 | 4 | 4 | 0 | 0 |
-| 198 | [Cavit Atmaca](sanatcilar/cavit-atmaca.md) | 1931, Adapazarı [1] – eksik | **22** | (IV · Gelişen) ön puan | %33 | 10 | 5 | 4 | 3 | 0 |
-| 199 | [İbrahim Safi](sanatcilar/ibrahim-safi.md) | 1898, Nahçıvan [1] – 1983 [1][3] | **22** | (IV · Gelişen) ön puan | %33 | 9 | 5 | 8 | 0 | 0 |
-| 200 | [Hakan Gürsoytrak](sanatcilar/hakan-gursoytrak.md) | 1963 [1] | **22** | (IV · Gelişen) ön puan | %27 | 8 | 0 | 4 | 10 | 0 |
-| 201 | [Şükrü Erdiren](sanatcilar/sukru-erdiren.md) | 1914, Yozgat [3], [4] – 1991 [4] | **22** | (IV · Gelişen) ön puan | %60 | 5 | 5 | 8 | 4 | 0 |
-| 202 | [Memduh Kuzay](sanatcilar/memduh-kuzay.md) | 1957, Kayseri | **21** | (IV · Gelişen) ön puan | %40 | 13 | 3 | 1 | 0 | 4 |
-| 203 | [Özgür Eryılmaz](sanatcilar/ozgur-eryilmaz.md) | 1972, Torul [1] | **21** | (IV · Gelişen) ön puan | %40 | 9 | 7 | 0 | 0 | 5 |
-| 204 | [Adnan Varınca](sanatcilar/adnan-varinca.md) | 1918, İstanbul [1] – 2014, İstanbul [1] | **21** | (IV · Gelişen) ön puan | %33 | 13 | 4 | 4 | 0 | 0 |
-| 205 | [Canan Tolon](sanatcilar/canan-tolon.md) | 1955, İstanbul [1] | **21** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 0 | 3 | 0 |
-| 206 | [Refik Fazıl Epikman](sanatcilar/refik-epikman.md) | Doğrulanacak – Doğrulanacak | **21** | (IV · Gelişen) ön puan | %27 | 6 | 0 | 9 | 6 | 0 |
-| 207 | [Namık İsmail](sanatcilar/namik-ismail.md) | 1890, Samsun [1] – 1935 [1] | **21** | (IV · Gelişen) ön puan | %33 | 7 | 2 | 7 | 5 | 0 |
-| 208 | [İrfan Okan](sanatcilar/irfan-okan.md) | 1960, İzmir [1] | **21** | (IV · Gelişen) ön puan | %27 | 11 | 8 | 2 | 0 | 0 |
-| 209 | [İhap Hulusi Görey](sanatcilar/ihap-hulusi-gorey.md) | 28 Kasım 1898, Kahire [1], [3] – 27 Mart 1986, İstanbul [1], [3] | **21** | (IV · Gelişen) ön puan | %40 | 5 | 6 | 0 | 10 | 0 |
-| 210 | [Serdar Dartar](sanatcilar/serdar-dartar.md) | 1987, Erzincan [1] | **21** | (IV · Gelişen) ön puan | %40 | 11 | 4 | 2 | 1 | 3 |
-| 211 | [Altan Çelem](sanatcilar/altan-celem.md) | 1969, Mülheim (Almanya) | **20** | (IV · Gelişen) ön puan | %40 | 7 | 7 | 3 | 0 | 3 |
-| 212 | [Alev Özas](sanatcilar/alev-ozas.md) | 1977, İstanbul (⚠ galeri beyanı (CV)) | **20** | (IV · Gelişen) ön puan | %33 | 6 | 7 | 0 | 0 | 7 |
-| 213 | [Mehmet Uygun](sanatcilar/mehmet-uygun.md) | 1964 [1] | **20** | (IV · Gelişen) ön puan | %40 | 11 | 4 | 0 | 0 | 5 |
-| 214 | [Ahmet Yeşil](sanatcilar/ahmet-yesil.md) | 1954, Mersin [1] | **20** | (IV · Gelişen) ön puan | %40 | 0 | 7 | 8 | 0 | 5 |
-| 215 | [Şefik Bursalı](sanatcilar/sefik-bursali.md) | 1903, Bursa [1] – 1990 [1] | **20** | (IV · Gelişen) ön puan | %27 | 11 | 4 | 5 | 0 | 0 |
-| 216 | [Balkan Naci İslimyeli](sanatcilar/balkan-naci-islimyeli.md) | 1947, Adapazarı [1] – 2022 [3] | **20** | (IV · Gelişen) ön puan | %33 | 14 | 0 | 4 | 2 | 0 |
-| 217 | [İsmet Doğan](sanatcilar/ismet-dogan.md) | 1957, Adıyaman [1] | **20** | (IV · Gelişen) ön puan | %27 | 11 | 9 | 0 | 0 | 0 |
-| 218 | [İlhan Koman](sanatcilar/ilhan-koman.md) | 17 Haziran 1921 [1] – 30 Aralık 1986 [1] | **20** | (IV · Gelişen) ön puan | %27 | 3 | 10 | 7 | 0 | 0 |
-| 219 | [Tanju Demirci](sanatcilar/tanju-demirci.md) | 1961, Keşan [1] | **20** | (IV · Gelişen) ön puan | %27 | 10 | 5 | 5 | 0 | 0 |
-| 220 | [Antonio Cosentino](sanatcilar/antonio-cosentino.md) | Eksik | **20** | (IV · Gelişen) ön puan | %27 | 4 | 16 | 0 | 0 | 0 |
-| 221 | [Haşim Nur Gürel](sanatcilar/hasim-nur-gurel.md) | 1948, İstanbul [1] – Eksik: Artam künyesi 2022 diyor; Elgiz Müzesi 2023’te anma sergisi açtı [2] | **20** | (IV · Gelişen) ön puan | %20 | 0 | 16 | 0 | 4 | 0 |
-| 222 | [Habip Aydoğdu](sanatcilar/habip-aydogdu.md) | 1952, Aydoğmuş köyü, Konya [2] | **20** | (IV · Gelişen) ön puan | %20 | 6 | 14 | 0 | 0 | 0 |
-| 223 | [Arzu Başaran](sanatcilar/arzu-basaran.md) | 1963, İstanbul [1] | **20** | (IV · Gelişen) ön puan | %33 | 11 | 5 | 4 | 0 | 0 |
-| 224 | [Nadide Akdeniz](sanatcilar/nadide-akdeniz.md) | 1945, Bor, Niğde [1] (bir fuar sayfası 1954 diyor; TCF ve Artam 1945) | **20** | (IV · Gelişen) ön puan | %33 | 7 | 9 | 4 | 0 | 0 |
-| 225 | [Ramazan Bayrakoğlu](sanatcilar/ramazan-bayrakoglu.md) | 1966, Balıkesir [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 9 | 7 | 4 | 0 | 0 |
-| 226 | [Saim Erken](sanatcilar/saim-erken.md) | 1965, Bilecik [2], [3] – eksik | **20** | (IV · Gelişen) ön puan | %40 | 5 | 6 | 5 | 4 | 0 |
-| 227 | [Mesrur İzzet (Durum)](sanatcilar/mesrur-izzet.md) | 6 Mayıs 1873, Bosna-Hersek [1], [2] – 18 Aralık 1952 [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 8 | 0 | 3 | 9 | 0 |
-| 228 | [Fahri Kaptan](sanatcilar/fahri-kaptan.md) | 1857 (Topallı soru işaretiyle) [1], [2] – 1917 [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 6 | 0 | 7 | 7 | 0 |
-| 229 | [Şevket Sönmez](sanatcilar/sevket-sonmez.md) | 1978, Plovdiv (Bulgaristan) | **20** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 0 | 0 | 2 |
-| 230 | [Erdal Alantar](sanatcilar/erdal-alantar.md) | 29 Ocak 1932, İstanbul [1] – 2014 [1] | **19** | (V · İzleme) ön puan | %40 | 0 | 9 | 2 | 3 | 5 |
-| 231 | [Claire Arkas](sanatcilar/claire-arkas.md) | 1978, İzmir [1] | **19** | (V · İzleme) ön puan | %40 | 10 | 5 | 0 | 0 | 4 |
-| 232 | [Hasan Kavruk](sanatcilar/hasan-kavruk.md) | 1919, Akseki – Doğrulanacak | **19** | (V · İzleme) ön puan | %47 | 10 | 3 | 0 | 2 | 4 |
-| 233 | [Muhittin Sebati](sanatcilar/muhittin-sebati.md) | 1901, Amasya [1] – 1932, İstanbul, Haydarpaşa Hastanesi [1] | **19** | (V · İzleme) ön puan | %27 | 13 | 0 | 0 | 6 | 0 |
-| 234 | [Ertuğrul Ateş](sanatcilar/ertugrul-ates.md) | 1954, Adana [1] | **19** | (V · İzleme) ön puan | %33 | 8 | 8 | 0 | 0 | 3 |
-| 235 | [Remzi İren](sanatcilar/remzi-iren.md) | 1943, Tokat [1] | **19** | (V · İzleme) ön puan | %33 | 8 | 4 | 1 | 0 | 6 |
-| 236 | [Ursula Soltermann Katipoğlu](sanatcilar/ursula-katipoglu.md) | İsviçre, Valais; yıl eksik [1] | **19** | (V · İzleme) ön puan | %40 | 7 | 8 | 0 | 0 | 4 |
-| 237 | [Ahu Akgün](sanatcilar/ahu-akgun.md) | Doğrulanacak | **19** | (V · İzleme) ön puan | %33 | 8 | 5 | 3 | 0 | 3 |
-| 238 | [Mithat Şen](sanatcilar/mithat-sen.md) | 1957 [1][2] | **19** | (V · İzleme) ön puan | %27 | 8 | 9 | 0 | 2 | 0 |
-| 239 | [Bedri Baykam](sanatcilar/bedri-baykam.md) | 1957 (İstanbul Modern sayfası; doğum yeri kaynakta yok) | **19** | (V · İzleme) ön puan | %27 | 6 | 9 | 4 | 0 | 0 |
-| 240 | [Nevin Çokay](sanatcilar/nevin-cokay.md) | 1930, İstanbul [1] | **19** | (V · İzleme) ön puan | %27 | 8 | 8 | 3 | 0 | 0 |
-| 241 | [Faruk Cimok](sanatcilar/faruk-cimok.md) | 1956, Reyhanlı, Hatay [1] | **19** | (V · İzleme) ön puan | %27 | 11 | 5 | 3 | 0 | 0 |
-| 242 | [Kadir Akyol](sanatcilar/kadir-akyol.md) | Çelişkili: 1984, Mardin [1]; 1990 [2]. Artam künyesi 1984. | **19** | (V · İzleme) ön puan | %40 | 8 | 9 | 2 | 0 | 0 |
-| 243 | [Sultan Adler (Sultan Acar)](sanatcilar/sultan-adler.md) | 1975, Bremen [1], [2], [3] | **19** | (V · İzleme) ön puan | %47 | 10 | 7 | 0 | 2 | 0 |
-| 244 | [Behruz Kuul](sanatcilar/behruz-kuul.md) | 23 Şubat 1988, Zeynəddin köyü, Babek rayonu, Nahçıvan [1] | **19** | (V · İzleme) ön puan | %47 | 5 | 7 | 0 | 1 | 6 |
-| 245 | [Ünsal Toker](sanatcilar/unsal-toker.md) | 1933, Kırklareli [1], [2] – eksik | **19** | (V · İzleme) ön puan | %47 | 7 | 5 | 3 | 4 | 0 |
-| 246 | [Cevdet Batur](sanatcilar/cevdet-batur.md) | eksik – eksik | **19** | (V · İzleme) ön puan | %40 | 4 | 5 | 7 | 3 | 0 |
-| 247 | [Ratip Aşir Acudoğu](sanatcilar/ratip-asir-acudogu.md) | 1897 [1] – 1957 [1] | **19** | (V · İzleme) ön puan | %40 | 9 | 0 | 5 | 5 | 0 |
-| 248 | [Mehmet Pesen](sanatcilar/mehmet-pesen.md) | 1923, İstanbul [1] – 2012 [1] | **18** | (V · İzleme) ön puan | %27 | 9 | 0 | 0 | 6 | 3 |
-| 249 | [Yusuf Katipoğlu](sanatcilar/yusuf-katipoglu.md) | 1941, Trabzon [1][2] – 4 Kasım 2018 [2]; cenazesi Kuzguncuk'tan Trabzon'a götürüldü [2] | **18** | (V · İzleme) ön puan | %40 | 9 | 5 | 0 | 0 | 4 |
-| 250 | [Yusuf Bilge](sanatcilar/yusuf-bilge.md) | 1959, Edremit [1] | **18** | (V · İzleme) ön puan | %33 | 11 | 2 | 0 | 1 | 4 |
-| 251 | [Sabiha Rüştü Bozcalı](sanatcilar/sabiha-bozcali.md) | 1904 [1] – 1998 [1] | **18** | (V · İzleme) ön puan | %27 | 8 | 6 | 4 | 0 | 0 |
-| 252 | [Nedret Sekban](sanatcilar/nedret-sekban.md) | 1953, Trabzon [1] | **18** | (V · İzleme) ön puan | %33 | 11 | 2 | 0 | 2 | 3 |
-| 253 | [Nevzat Akoral](sanatcilar/nevzat-akoral.md) | 1926, Manisa [1] – 2016 [1] | **18** | (V · İzleme) ön puan | %27 | 14 | 0 | 4 | 0 | 0 |
-| 254 | [Temür Köran](sanatcilar/temur-koran.md) | 1960, Şanlıurfa [1] | **18** | (V · İzleme) ön puan | %20 | 8 | 6 | 4 | 0 | 0 |
-| 255 | [Ebru Uygun](sanatcilar/ebru-uygun.md) | 1974, İstanbul [1] | **18** | (V · İzleme) ön puan | %33 | 3 | 12 | 3 | 0 | 0 |
-| 256 | [Bünyamin Özgültekin](sanatcilar/bunyamin-ozgultekin.md) | eksik – eksik | **18** | (V · İzleme) ön puan | %40 | 2 | 7 | 4 | 5 | 0 |
-| 257 | [Didem Erbaş](sanatcilar/didem-erbas.md) | 1985, İstanbul [1] | **17** | (V · İzleme) ön puan | %40 | 9 | 6 | 2 | 0 | 0 |
-| 258 | [Bihrat Mavitan](sanatcilar/bihrat-mavitan.md) | 1948, Gavur (İzmir) [1] | **17** | (V · İzleme) ön puan | %33 | 11 | 2 | 1 | 0 | 3 |
-| 259 | [Engin Korkmaz](sanatcilar/engin-korkmaz.md) | 1972, Erzurum [1] | **17** | (V · İzleme) ön puan | %33 | 10 | 3 | 1 | 0 | 3 |
-| 260 | [Fahri Sümer](sanatcilar/fahri-sumer.md) | 1942, Bozüyük [1] | **17** | (V · İzleme) ön puan | %27 | 11 | 3 | 0 | 0 | 3 |
-| 261 | [Burcu Perçin](sanatcilar/burcu-percin.md) | 1979, Ankara [1] | **17** | (V · İzleme) ön puan | %27 | 8 | 5 | 4 | 0 | 0 |
-| 262 | [Resul Aytemür](sanatcilar/resul-aytemur.md) | 1951, Malatya [1] | **17** | (V · İzleme) ön puan | %27 | 8 | 7 | 2 | 0 | 0 |
-| 263 | [Pindaros Platonidis](sanatcilar/pindaros-platonidis.md) | 1914 [1]; İstanbul doğumlu [5] – 1988 [1]; Atina’da öldü [5] | **17** | (V · İzleme) ön puan | %33 | 2 | 7 | 0 | 8 | 0 |
-| 264 | [Halis Efe Saral](sanatcilar/halis-efe-saral.md) | 1996, Bursa [1], [2] | **17** | (V · İzleme) ön puan | %33 | 6 | 7 | 0 | 1 | 3 |
-| 265 | [Gülay Yüksel](sanatcilar/gulay-yuksel.md) | 1951 [1], [2] | **17** | (V · İzleme) ön puan | %40 | 8 | 4 | 0 | 2 | 3 |
-| 266 | [Ender Dandul](sanatcilar/ender-dandul.md) | 1955 [1], [2] | **17** | (V · İzleme) ön puan | %40 | 6 | 7 | 0 | 1 | 3 |
-| 267 | [Adil Salih](sanatcilar/adil-salih.md) | 1964 ya da 1965, Trabzon [1], [2] | **17** | (V · İzleme) ön puan | %33 | 2 | 4 | 7 | 1 | 3 |
-| 268 | [Nur Koçak](sanatcilar/nur-kocak.md) | 1941 [1] – eksik | **17** | (V · İzleme) ön puan | %33 | 8 | 2 | 0 | 7 | 0 |
-| 269 | [İbrahim Özsözgün](sanatcilar/ibrahim-ozsozgun.md) | 1994, Diyarbakır [1][2] | **16** | (V · İzleme) ön puan | %27 | 7 | 3 | 4 | 0 | 2 |
-| 270 | [Mahir Güven](sanatcilar/mahir-guven.md) | 1958, İstanbul [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 2 | 3 | 0 | 3 |
-| 271 | [Dilek Demirci](sanatcilar/dilek-demirci.md) | 1957, Kayseri [1] | **16** | (V · İzleme) ön puan | %27 | 11 | 2 | 0 | 0 | 3 |
-| 272 | [Emin Mete Erdoğan](sanatcilar/emin-mete-erdogan.md) | 1982, İstanbul [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 7 | 0 | 1 | 0 |
-| 273 | [Nejat Satı](sanatcilar/nejat-sati.md) | 1982, İzmir [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 8 | 0 | 0 | 0 |
-| 274 | [Kemal Seyhan](sanatcilar/kemal-seyhan.md) | 1960, Kayseri [1] | **16** | (V · İzleme) ön puan | %27 | 4 | 8 | 4 | 0 | 0 |
-| 275 | [Şükrü Karakuş](sanatcilar/sukru-karakus.md) | 1956, Malatya [1] | **16** | (V · İzleme) ön puan | %20 | 8 | 8 | 0 | 0 | 0 |
-| 276 | [Leyla Afacan Kodaman](sanatcilar/leyla-afacan-kodaman.md) | Trabzon (yıl yok) [2] | **16** | (V · İzleme) ön puan | %40 | 9 | 2 | 0 | 1 | 4 |
-| 277 | [Sadık Göktuna](sanatcilar/sadik-goktuna.md) | 1876, Vidin [1] – 1951 [1] | **16** | (V · İzleme) ön puan | %27 | 3 | 6 | 0 | 7 | 0 |
-| 278 | [Burhan Yıldırım](sanatcilar/burhan-yildirim.md) | eksik – eksik | **16** | (V · İzleme) ön puan | %33 | 0 | 8 | 0 | 5 | 3 |
-| 279 | [Nüzhet İslimyeli](sanatcilar/nuzhet-islimyeli.md) | 1913, Mudanya [1] – 6 Mart 2005, Ankara [1] | **16** | (V · İzleme) ön puan | %40 | 4 | 4 | 1 | 7 | 0 |
-| 280 | [Kristin Saleri](sanatcilar/kristin-saleri.md) | Doğrulanacak, İstanbul – Doğrulanacak | **15** | (V · İzleme) ön puan | %40 | 3 | 5 | 0 | 2 | 5 |
-| 281 | [Elif Özen](sanatcilar/elif-ozen.md) | 1987, İzmir [1] | **15** | (V · İzleme) ön puan | %33 | 7 | 5 | 2 | 1 | 0 |
-| 282 | [Turgut Zaim](sanatcilar/turgut-zaim.md) | 1906 [1] – 1974 [1] | **15** | (V · İzleme) ön puan | %33 | 10 | 0 | 3 | 2 | 0 |
-| 283 | [Arif Bedii Kaptan](sanatcilar/arif-kaptan.md) | 1906, İstanbul [1] – 1979 [1] | **15** | (V · İzleme) ön puan | %33 | 8 | 2 | 3 | 2 | 0 |
-| 284 | [Mahmut Cûda](sanatcilar/mahmut-cuda.md) | Doğrulanacak – Doğrulanacak | **15** | (V · İzleme) ön puan | %20 | 6 | 0 | 0 | 9 | 0 |
-| 285 | [Zühtü Müridoğlu](sanatcilar/zuhtu-muridoglu.md) | 1906, İstanbul [1] – 1992, İstanbul [1] | **15** | (V · İzleme) ön puan | %20 | 15 | 0 | 0 | 0 | 0 |
-| 286 | [Maide Bulak](sanatcilar/maide-bulak.md) | 1973, İstanbul [1] | **15** | (V · İzleme) ön puan | %20 | 8 | 5 | 2 | 0 | 0 |
-| 287 | [Cem Sağbil](sanatcilar/cem-sagbil.md) | 1958, Kandilli, Zonguldak [1][2] | **15** | (V · İzleme) ön puan | %33 | 10 | 4 | 1 | 0 | 0 |
-| 288 | [Atilla Galip Pınar](sanatcilar/atilla-galip-pinar.md) | 1978, Ankara [2] | **15** | (V · İzleme) ön puan | %27 | 8 | 5 | 2 | 0 | 0 |
-| 289 | [Seher Uysal](sanatcilar/seher-uysal.md) | 1983 [2], [3] | **15** | (V · İzleme) ön puan | %27 | 9 | 6 | 0 | 0 | 0 |
-| 290 | [Güler Genç Erol](sanatcilar/guler-genc-erol.md) | Rize (yıl yok) [3], [6] | **15** | (V · İzleme) ön puan | %27 | 8 | 4 | 0 | 0 | 3 |
-| 291 | [Hale Hülya Nurol](sanatcilar/hale-nurol.md) | eksik | **15** | (V · İzleme) ön puan | %33 | 0 | 5 | 6 | 0 | 4 |
-| 292 | [Muammer Durmuş](sanatcilar/muammer-durmus.md) | 1944, Uşak [1], [2] – eksik | **15** | (V · İzleme) ön puan | %33 | 4 | 7 | 0 | 4 | 0 |
-| 293 | [Sezai Kara](sanatcilar/sezai-kara.md) | eksik – eksik | **15** | (V · İzleme) ön puan | %33 | 0 | 4 | 7 | 1 | 3 |
-| 294 | [Uğur Mine Tamay](sanatcilar/ugur-mine-tamay.md) | Doğrulanacak | **14** | (V · İzleme) ön puan | %27 | 3 | 8 | 0 | 0 | 3 |
-| 295 | [Merve Vural](sanatcilar/merve-vural.md) | 1989, İstanbul [1] | **14** | (V · İzleme) ön puan | %27 | 7 | 4 | 3 | 0 | 0 |
-| 296 | [Şenol Yorozlu](sanatcilar/senol-yorozlu.md) | 1950, Trabzon [1] | **14** | (V · İzleme) ön puan | %20 | 8 | 4 | 2 | 0 | 0 |
-| 297 | [Nihat Evren Derman](sanatcilar/nihat-evren-derman.md) | 1981, İstanbul [1] | **14** | (V · İzleme) ön puan | %20 | 8 | 6 | 0 | 0 | 0 |
-| 298 | [Erdal Duman](sanatcilar/erdal-duman.md) | 1976, Hof, Almanya [1] | **14** | (V · İzleme) ön puan | %27 | 8 | 6 | 0 | 0 | 0 |
-| 299 | [Serdar Acar](sanatcilar/serdar-acar.md) | 1992, İstanbul [1], [2] | **14** | (V · İzleme) ön puan | %27 | 8 | 5 | 1 | 0 | 0 |
-| 300 | [Sinem Kaya](sanatcilar/sinem-kaya.md) | 1985, İstanbul [1] | **14** | (V · İzleme) ön puan | %27 | 9 | 2 | 3 | 0 | 0 |
-| 301 | [Fausto Zonaro](sanatcilar/fausto-zonaro.md) | 18 Eylül 1854, Masi (Padova) [1], [2] – 19 Temmuz 1929, Sanremo [1], [2] | **14** | (V · İzleme) ön puan | %27 | 4 | 4 | 0 | 6 | 0 |
-| 302 | [Yücel Dönmez](sanatcilar/yucel-donmez.md) | eksik (yalnız galeri kaynaklarında 1946 ya da 1956, Kars; Artam 1956) | **14** | (V · İzleme) ön puan | %33 | 0 | 5 | 0 | 9 | 0 |
-| 303 | [Rahim Ekiz](sanatcilar/rahim-ekiz.md) | 1955, Samsun (galeri beyanı) [1] – 25 Mayıs 1987 (galeri beyanı) [1] | **14** | (V · İzleme) ön puan | %33 | 5 | 3 | 1 | 1 | 4 |
-| 304 | [Bedia Güleryüz](sanatcilar/bedia-guleryuz.md) | 1908 [1] – 1991 [1] | **14** | (V · İzleme) ön puan | %33 | 8 | 2 | 0 | 4 | 0 |
-| 305 | [Hale Tenger](sanatcilar/hale-tenger.md) | eksik – eksik | **14** | (V · İzleme) ön puan | %27 | 0 | 9 | 0 | 5 | 0 |
-| 306 | [Necdet Kalay](sanatcilar/necdet-kalay.md) | 1932, İstanbul | **14** | (V · İzleme) ön puan | %27 | 6 | 4 | 1 | 0 | 3 |
-| 307 | [Oya Zaim Katoğlu](sanatcilar/oya-zaim-katoglu.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 0 | 0 | 0 | 7 | 6 |
-| 308 | [Hüseyin Bilişik](sanatcilar/huseyin-bilisik.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 0 | 5 | 0 | 3 | 5 |
-| 309 | [Güzin Duran](sanatcilar/guzin-duran.md) | 1898 [1] – 1981 [1] | **13** | (V · İzleme) ön puan | %20 | 7 | 0 | 0 | 6 | 0 |
-| 310 | [Aka Gündüz Temur](sanatcilar/aka-gunduz-temur.md) | 1941, Malatya [1] – eksik | **13** | (V · İzleme) ön puan | %27 | 7 | 3 | 0 | 0 | 3 |
-| 311 | [Şeref Bigalı](sanatcilar/seref-bigali.md) | 31 Ekim 1925, Bergama (Göçeyli) [1][2] – 2005 [2] | **13** | (V · İzleme) ön puan | %20 | 11 | 0 | 0 | 2 | 0 |
-| 312 | [Hasan Hulusi Mercan](sanatcilar/hulusi-mercan.md) | 1913, Söğüt [1] – 1988 [1] | **13** | (V · İzleme) ön puan | %20 | 11 | 2 | 0 | 0 | 0 |
-| 313 | [Hakan Özdil](sanatcilar/hakan-ozdil.md) | 1983, İstanbul [1] | **13** | (V · İzleme) ön puan | %33 | 4 | 5 | 0 | 0 | 4 |
-| 314 | [Vedat Hazneci](sanatcilar/vedat-hazneci.md) | 1949, Merzifon [1], [2] – eksik | **13** | (V · İzleme) ön puan | %33 | 4 | 3 | 0 | 0 | 6 |
-| 315 | [Fahir Aksoy](sanatcilar/fahir-aksoy.md) | İstanbul; yıl kaynaklarda 1914, 1916 ya da 17 Mart 1917 [1], [2] – eksik | **13** | (V · İzleme) ön puan | %27 | 0 | 7 | 0 | 6 | 0 |
-| 316 | [Hüseyin Zekâi Paşa](sanatcilar/huseyin-zekai-pasa.md) | 1860, Üsküdar [1] – eksik | **13** | (V · İzleme) ön puan | %27 | 4 | 2 | 0 | 7 | 0 |
-| 317 | [Raşit Altun](sanatcilar/rasit-altun.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 6 | 3 | 0 | 0 | 4 |
-| 318 | [Bubi](sanatcilar/bubi.md) | Doğrulanacak | **12** | (V · İzleme) ön puan | %27 | 0 | 6 | 0 | 2 | 4 |
-| 319 | [Birol Kutadgu](sanatcilar/birol-kutadgu.md) | eksik | **12** | (V · İzleme) ön puan | %20 | 0 | 9 | 0 | 0 | 3 |
-| 320 | [Sadık Arı](sanatcilar/sadik-ari.md) | 1989, Akhisar (Manisa) [1] | **12** | (V · İzleme) ön puan | %20 | 6 | 6 | 0 | 0 | 0 |
-| 321 | [Adil Doğançay](sanatcilar/adil-dogancay.md) | 1900, İstanbul [1] – 1990 [1] | **12** | (V · İzleme) ön puan | %27 | 0 | 10 | 0 | 2 | 0 |
-| 322 | [Onur Gülfidan](sanatcilar/onur-gulfidan.md) | 1974, İstanbul [1] | **12** | (V · İzleme) ön puan | %27 | 8 | 4 | 0 | 0 | 0 |
-| 323 | [Cemil Eren](sanatcilar/cemil-eren.md) | 1927 (Artam künyesi; bağımsız kaynakla doğrulanacak) – 2016 (Artam künyesi; doğrulanacak) | **12** | (V · İzleme) ön puan | %20 | 0 | 5 | 7 | 0 | 0 |
-| 324 | [Alp Bartu](sanatcilar/alp-bartu.md) | 1947, Manisa [1], [2] | **12** | (V · İzleme) ön puan | %27 | 6 | 3 | 0 | 0 | 3 |
-| 325 | [M. Erol Çatal](sanatcilar/erol-catal.md) | 1935, Osmancık (Çorum) [1], [2] | **12** | (V · İzleme) ön puan | %47 | 1 | 6 | 0 | 1 | 4 |
-| 326 | [Yusuf Tarım](sanatcilar/yusuf-tarim.md) | 13 Ocak 1959, Rize (galeri beyanı) [1] | **12** | (V · İzleme) ön puan | %40 | 0 | 4 | 2 | 1 | 5 |
-| 327 | [Binnur Yücebaş](sanatcilar/binnur-yucebas.md) | 1980, Niğde (galeri beyanı) [1] | **12** | (V · İzleme) ön puan | %27 | 4 | 4 | 0 | 0 | 4 |
-| 328 | [Hüsnü Koldaş](sanatcilar/husnu-koldas.md) | 1949 [1] – eksik | **12** | (V · İzleme) ön puan | %33 | 0 | 5 | 2 | 5 | 0 |
-| 329 | [Fatih Urunç](sanatcilar/fatih-urunc.md) | 1966 [1], [2] – 2012 [1] | **12** | (V · İzleme) ön puan | %27 | 0 | 3 | 0 | 4 | 5 |
-| 330 | [Ali Cemal Benim](sanatcilar/ali-cemal-benim.md) | eksik – eksik | **12** | (V · İzleme) ön puan | %27 | 0 | 2 | 6 | 4 | 0 |
+| 126 | [Ali Cemal Ben’im](sanatcilar/ali-cemal-benim.md) | Beyrut (yıl eksik) [1] – eksik | **30** | (IV · Gelişen) ön puan | %47 | 8 | 7 | 6 | 9 | 0 |
+| 127 | [Fikret Otyam](sanatcilar/fikret-otyam.md) | 19 Aralık 1926, Aksaray [1][2] – 9 Ağustos 2015, Antalya [1][2] | **29** | (IV · Gelişen) ön puan | %47 | 8 | 8 | 2 | 7 | 4 |
+| 128 | [Cihat Burak](sanatcilar/cihat-burak.md) | 1915, İstanbul [1] – 3 Mart 1994 [1] | **29** | (IV · Gelişen) ön puan | %40 | 10 | 8 | 4 | 4 | 3 |
+| 129 | [Güngör Taner](sanatcilar/gungor-taner.md) | 1941, İstanbul [1][2] | **29** | (IV · Gelişen) ön puan | %47 | 12 | 5 | 9 | 0 | 3 |
+| 130 | [Şükriye Dikmen](sanatcilar/sukriye-dikmen.md) | 1918, İstanbul (Büyükada) [1][2] – 16 Eylül 2000, İstanbul [1][2] | **29** | (IV · Gelişen) ön puan | %40 | 12 | 14 | 0 | 3 | 0 |
+| 131 | [Yüksel Arslan](sanatcilar/yuksel-arslan.md) | 1933, İstanbul [1][2] – 2017, Paris [2][3] | **29** | (IV · Gelişen) ön puan | %27 | 0 | 25 | 4 | 0 | 0 |
+| 132 | [Yalçın Gökçebağ](sanatcilar/yalcin-gokcebag.md) | 1944, Ortaköy, Denizli [1] | **29** | (IV · Gelişen) ön puan | %33 | 11 | 10 | 5 | 0 | 3 |
+| 133 | [Gencay Kasapçı](sanatcilar/gencay-kasapci.md) | 1933, Ankara [1] – Eksik (Erimtan Müzesi vefatından sonra açılan ilk kapsamlı sergi diyor) [2] | **29** | (IV · Gelişen) ön puan | %33 | 12 | 12 | 5 | 0 | 0 |
+| 134 | [Nüzhet Kutluğ](sanatcilar/nuzhet-kutlug.md) | 1932, Konya [1] | **29** | (IV · Gelişen) ön puan | %40 | 14 | 10 | 5 | 0 | 0 |
+| 135 | [Devabil Kara](sanatcilar/devabil-kara.md) | 1962, Şenkaya, Erzurum [1], [2] | **29** | (IV · Gelişen) ön puan | %47 | 13 | 5 | 11 | 0 | 0 |
+| 136 | [Mahir Tomruk](sanatcilar/mahir-tomruk.md) | eksik – 9 Şubat 1949 [7] | **29** | (IV · Gelişen) ön puan | %47 | 13 | 2 | 7 | 7 | 0 |
+| 137 | [Eren Eyüboğlu](sanatcilar/eren-eyuboglu.md) | Çelişkili: 1913 (KTB [1]) ve 1907 (İstanbul Modern, VIAF [2]); Romanya. Belirleyici kaynak 1988 ölüm haberleri – 1988 [1] | **28** | (IV · Gelişen) ön puan | %40 | 11 | 9 | 5 | 0 | 3 |
+| 138 | [Medine İrak](sanatcilar/medine-irak.md) | 1983 [1] | **28** | (IV · Gelişen) ön puan | %53 | 12 | 11 | 2 | 0 | 3 |
+| 139 | [Seyyit Bozdoğan](sanatcilar/seyyit-bozdogan.md) | 1941, Kozan | **28** | (IV · Gelişen) ön puan | %53 | 15 | 7 | 2 | 1 | 3 |
+| 140 | [Leyla Gamsız (Sarptürk)](sanatcilar/leyla-gamsiz.md) | 1921, İstanbul [2] – 13 Temmuz 2010, İstanbul [1] | **28** | (IV · Gelişen) ön puan | %47 | 7 | 4 | 8 | 5 | 4 |
+| 141 | [Ali Teoman Germaner (Aloş)](sanatcilar/ali-teoman-germaner.md) | 1934, İstanbul [1] | **28** | (IV · Gelişen) ön puan | %33 | 15 | 6 | 7 | 0 | 0 |
+| 142 | [Alp Tamer Ulukılıç](sanatcilar/alp-tamer-ulukilic.md) | 1957, Bitlis Mutki [1], [2] | **28** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 5 | 5 | 0 |
+| 143 | [Hüseyin Yüce](sanatcilar/huseyin-yuce.md) | 1928, Kütahya, Güveççi köyü; yıl kaynaklarda ayrışıyor [2], [3] – 7 Şubat 2015, Kütahya; Güveççi’de toprağa verildi [2], [3] | **28** | (IV · Gelişen) ön puan | %47 | 0 | 13 | 3 | 9 | 3 |
+| 144 | [Yusuf Taktak](sanatcilar/yusuf-taktak.md) | 1951, Bolvadin [1], [2], [3] | **28** | (IV · Gelişen) ön puan | %47 | 11 | 8 | 0 | 9 | 0 |
+| 145 | [Ramiz Aydın](sanatcilar/ramiz-aydin.md) | 1937, Espiye (Giresun) – 2023 | **28** | (IV · Gelişen) ön puan | %47 | 10 | 8 | 5 | 0 | 5 |
+| 146 | [Ruzin Gerçin](sanatcilar/ruzin-gercin.md) | 1929 [1] – 2011 [1] | **27** | (IV · Gelişen) ön puan | %53 | 7 | 7 | 7 | 6 | 0 |
+| 147 | [Belkıs Mustafa](sanatcilar/belkis-mustafa.md) | 1896 ya da 1898, İstanbul; yıl kaynaklarda ayrışıyor [1], [2], [3] – 29 Ocak 1925, Berlin [1], [2], [3] | **27** | (IV · Gelişen) ön puan | %40 | 11 | 7 | 0 | 9 | 0 |
+| 148 | [Yavuz Tanyeli](sanatcilar/yavuz-tanyeli.md) | 1950, Trabzon | **26** | (IV · Gelişen) ön puan | %40 | 0 | 12 | 4 | 4 | 6 |
+| 149 | [Mustafa Pilevneli](sanatcilar/mustafa-pilevneli.md) | 1940, İstanbul | **26** | (IV · Gelişen) ön puan | %47 | 13 | 8 | 1 | 0 | 4 |
+| 150 | [Mustafa Pancar](sanatcilar/mustafa-pancar.md) | 1964, İstanbul – 4 Şubat 2026 (Londra; yer yalnız Vikipedi'de, kaynaksız) | **26** | (IV · Gelişen) ön puan | %40 | 8 | 9 | 4 | 2 | 3 |
+| 151 | [Kemal Önsoy](sanatcilar/kemal-onsoy.md) | 1954, Eğridir [1] | **26** | (IV · Gelişen) ön puan | %33 | 6 | 10 | 7 | 0 | 3 |
+| 152 | [Murat Akagündüz](sanatcilar/murat-akagunduz.md) | 1970, İzmit [1] | **26** | (IV · Gelişen) ön puan | %33 | 8 | 14 | 0 | 4 | 0 |
+| 153 | [Feyhaman Duran](sanatcilar/feyhaman-duran.md) | 1886, Kadıköy, İstanbul [1][2] – 1970 [1][2] | **26** | (IV · Gelişen) ön puan | %40 | 7 | 3 | 10 | 6 | 0 |
+| 154 | [Melahat Ekinci](sanatcilar/melahat-ekinci.md) | 1913 [1] – 1971 [1] | **26** | (IV · Gelişen) ön puan | %40 | 8 | 5 | 8 | 5 | 0 |
+| 155 | [Serdar Leblebici](sanatcilar/serdar-leblebici.md) | 1961, İzmir [1], [2] | **26** | (IV · Gelişen) ön puan | %53 | 7 | 14 | 1 | 1 | 3 |
+| 156 | [Turgut Uzunömeroğlu](sanatcilar/turgut-uzunomeroglu.md) | 1934, Görele [1], [2] – 2009 [2] | **26** | (IV · Gelişen) ön puan | %47 | 6 | 6 | 7 | 2 | 5 |
+| 157 | [Akdoğan Topaçlıoğlu](sanatcilar/akdogan-topaclioglu.md) | 1959, Ankara [1], [2] | **26** | (IV · Gelişen) ön puan | %53 | 6 | 7 | 7 | 3 | 3 |
+| 158 | [Yiğit Altıparmakoğulları](sanatcilar/yigit-altiparmakogullari.md) | 1977, Bursa [1], [7] | **26** | (IV · Gelişen) ön puan | %53 | 11 | 8 | 3 | 1 | 3 |
+| 159 | [Diyarbakırlı Tahsin](sanatcilar/diyarbakirli-tahsin.md) | Diyarbakır; yıl eksik [1], [2] – 1937; bir galeri metni 1931 verir [6] | **26** | (IV · Gelişen) ön puan | %47 | 4 | 6 | 7 | 9 | 0 |
+| 160 | [Hasan Rıza](sanatcilar/hasan-riza.md) | 1858 ya da 1860 (kaynaklar ayrışıyor), İstanbul [1], [2], [3] – 1913, Edirne [1], [3], [4] | **26** | (IV · Gelişen) ön puan | %40 | 9 | 0 | 6 | 11 | 0 |
+| 161 | [Nedim Günsür](sanatcilar/nedim-gunsur.md) | 1924, Ayvalık [1] – 1994, İzmir [1] | **25** | (IV · Gelişen) ön puan | %33 | 13 | 0 | 6 | 6 | 0 |
+| 162 | [Edip Hakkı Köseoğlu](sanatcilar/edip-hakki-koseoglu.md) | 1904, İstanbul [1] – 1990 [1] | **25** | (IV · Gelişen) ön puan | %40 | 13 | 0 | 3 | 6 | 3 |
+| 163 | [Fevzi Karakoç](sanatcilar/fevzi-karakoc.md) | 1947, Çankırı [1][2] | **25** | (IV · Gelişen) ön puan | %47 | 13 | 4 | 5 | 0 | 3 |
+| 164 | [Selma Gürbüz](sanatcilar/selma-gurbuz.md) | 1960, İstanbul [1] – eksik (2021 yılı yalnız Artam sayfasında; teyide muhtaç) | **25** | (IV · Gelişen) ön puan | %33 | 9 | 11 | 0 | 5 | 0 |
+| 165 | [Zeki Kocamemi](sanatcilar/zeki-kocamemi.md) | 1900, İstanbul (Fatih) [1] – 1959 [1] | **25** | (IV · Gelişen) ön puan | %33 | 15 | 0 | 4 | 6 | 0 |
+| 166 | [Saim Özeren](sanatcilar/saim-ozeren.md) | 1900 [1] – 1964, İstanbul [1] | **25** | (IV · Gelişen) ön puan | %40 | 8 | 7 | 0 | 10 | 0 |
+| 167 | [Utku Varlık](sanatcilar/utku-varlik.md) | 1942, Bolu [1] | **25** | (IV · Gelişen) ön puan | %40 | 12 | 3 | 4 | 3 | 3 |
+| 168 | [Erol Akyavaş](sanatcilar/erol-akyavas.md) | 1932, Ankara [1] – 1999 [1] | **25** | (IV · Gelişen) ön puan | %33 | 8 | 8 | 4 | 5 | 0 |
+| 169 | [Kezban Arca Batıbeki](sanatcilar/kezban-arca-batibeki.md) | 1956, İstanbul [1] | **25** | (IV · Gelişen) ön puan | %33 | 8 | 14 | 3 | 0 | 0 |
+| 170 | [Erdoğan Zümrütoğlu](sanatcilar/erdogan-zumrutoglu.md) | 1970, Konya [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 8 | 11 | 4 | 2 | 0 |
+| 171 | [Emel Şahinkaya (Günsür)](sanatcilar/emel-sahinkaya-gunsur.md) | 1957, İstanbul [1], [2] – 2019 [2] | **25** | (IV · Gelişen) ön puan | %47 | 8 | 7 | 1 | 6 | 3 |
+| 172 | [Funda İyce Tuncel](sanatcilar/funda-iyce-tuncel.md) | 1968, Ankara [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 6 | 10 | 0 | 6 | 3 |
+| 173 | [Mehmet Ali Laga](sanatcilar/mehmet-ali-laga.md) | 1878, Trablusgarp [1], [2] – Eylül 1947 (büyük olasılıkla 1 Eylül), İstanbul [1], [2] | **25** | (IV · Gelişen) ön puan | %47 | 5 | 8 | 1 | 11 | 0 |
+| 174 | [Agop Arad](sanatcilar/agop-arad.md) | 1913, Eskişehir [1], [2], [3] – 1990; bir kaynak 4 Ekim 1990 verir [1], [2] | **25** | (IV · Gelişen) ön puan | %40 | 7 | 10 | 1 | 7 | 0 |
+| 175 | [Ömer Adil](sanatcilar/omer-adil.md) | eksik – eksik | **25** | (IV · Gelişen) ön puan | %47 | 11 | 3 | 5 | 6 | 0 |
+| 176 | [Dinçer Erimez](sanatcilar/dincer-erimez.md) | 1932, İstanbul [1] – eksik | **24** | (IV · Gelişen) ön puan | %53 | 14 | 3 | 0 | 3 | 4 |
+| 177 | [Seçkin Pirim](sanatcilar/seckin-pirim.md) | 1977, Ankara [1], [2] | **24** | (IV · Gelişen) ön puan | %40 | 8 | 11 | 1 | 4 | 0 |
+| 178 | [Hamza İnanç](sanatcilar/hamza-inanc.md) | 1930, Ladik (Samsun) [1], [2] – 2020, İstanbul [1], [2] | **24** | (IV · Gelişen) ön puan | %53 | 11 | 4 | 3 | 6 | 0 |
+| 179 | [Mehmet Yücetürk](sanatcilar/mehmet-yuceturk.md) | 1912, Bolu [1] – Ocak 1992, Bolu [1] | **24** | (IV · Gelişen) ön puan | %47 | 7 | 8 | 2 | 7 | 0 |
+| 180 | [Fethi Arda](sanatcilar/fethi-arda.md) | 1934, Elazığ [1] – eksik | **24** | (IV · Gelişen) ön puan | %40 | 6 | 8 | 3 | 7 | 0 |
+| 181 | [Mahmut Karatoprak](sanatcilar/mahmut-karatoprak.md) | 1953, Kayseri [1] | **23** | (IV · Gelişen) ön puan | %47 | 11 | 2 | 5 | 0 | 5 |
+| 182 | [Halil Dikmen](sanatcilar/halil-dikmen.md) | 1906, İstanbul [1] – 1964 [1] | **23** | (IV · Gelişen) ön puan | %33 | 14 | 0 | 3 | 6 | 0 |
+| 183 | [Adem Genç](sanatcilar/adem-genc.md) | 1944, Ardeşen (Rize) [1] | **23** | (IV · Gelişen) ön puan | %40 | 14 | 3 | 2 | 0 | 4 |
+| 184 | [Hakan Esmer](sanatcilar/hakan-esmer.md) | 1973, Trabzon [1] | **23** | (IV · Gelişen) ön puan | %47 | 1 | 12 | 4 | 0 | 6 |
+| 185 | [Selim Altan](sanatcilar/selim-altan.md) | 1959, İstanbul | **23** | (IV · Gelişen) ön puan | %40 | 8 | 9 | 2 | 1 | 3 |
+| 186 | [Muzaffer Akyol](sanatcilar/muzaffer-akyol.md) | 1945, Trabzon (Divranoz/Gölçayır köyü) [1][2] | **23** | (IV · Gelişen) ön puan | %40 | 9 | 9 | 0 | 0 | 5 |
+| 187 | [Orhan Taylan](sanatcilar/orhan-taylan.md) | 1941, Samsun [1][2] – 2023, İstanbul [2][3] | **23** | (IV · Gelişen) ön puan | %40 | 4 | 9 | 3 | 7 | 0 |
+| 188 | [Barış Sarıbaş](sanatcilar/baris-saribas.md) | 1979, İzmir [1] | **23** | (IV · Gelişen) ön puan | %27 | 8 | 12 | 3 | 0 | 0 |
+| 189 | [Ekrem Kutlu](sanatcilar/ekrem-kutlu.md) | 1974, Akçaabat (Trabzon) [1], [2], [3] | **23** | (IV · Gelişen) ön puan | %53 | 7 | 8 | 0 | 5 | 3 |
+| 190 | [Neslihan Özgenç](sanatcilar/neslihan-ozgenc.md) | 1976, Trabzon [1], [3] | **23** | (IV · Gelişen) ön puan | %47 | 10 | 9 | 0 | 1 | 3 |
+| 191 | [Nihat Kahraman](sanatcilar/nihat-kahraman.md) | 1951, Denizli [1], [2] – eksik | **23** | (IV · Gelişen) ön puan | %53 | 12 | 4 | 4 | 3 | 0 |
+| 192 | [Coşkun Sami](sanatcilar/coskun-sami.md) | 1973, Silistre (Bulgaristan) | **23** | (IV · Gelişen) ön puan | %33 | 10 | 10 | 0 | 0 | 3 |
+| 193 | [Şeref Akdik](sanatcilar/seref-akdik.md) | 1899, İstanbul [1] – 1972 [1] | **22** | (IV · Gelişen) ön puan | %27 | 15 | 0 | 0 | 7 | 0 |
+| 194 | [Nurullah Berk](sanatcilar/nurullah-berk.md) | 1906, İstanbul [1] – 1982 [1] | **22** | (IV · Gelişen) ön puan | %33 | 15 | 0 | 1 | 6 | 0 |
+| 195 | [Mustafa Esirkuş](sanatcilar/mustafa-esirkus.md) | 1921 (teyide muhtaç; yalnız Artam listesinde) – 1989 (teyide muhtaç; yalnız Artam listesinde) | **22** | (IV · Gelişen) ön puan | %27 | 8 | 2 | 7 | 5 | 0 |
+| 196 | [Hoca Ali Rıza](sanatcilar/hoca-ali-riza.md) | 1858, Üsküdar [1] – 1930 [1] | **22** | (IV · Gelişen) ön puan | %33 | 9 | 1 | 7 | 5 | 0 |
+| 197 | [Ergin İnan](sanatcilar/ergin-inan.md) | 1943, Malatya (yalnız fuar sayfasında; teyide muhtaç) | **22** | (IV · Gelişen) ön puan | %33 | 7 | 3 | 7 | 0 | 5 |
+| 198 | [Alaettin Aksoy](sanatcilar/alaettin-aksoy.md) | 1942, Trabzon [1] | **22** | (IV · Gelişen) ön puan | %33 | 14 | 4 | 4 | 0 | 0 |
+| 199 | [Cavit Atmaca](sanatcilar/cavit-atmaca.md) | 1931, Adapazarı [1] – eksik | **22** | (IV · Gelişen) ön puan | %33 | 10 | 5 | 4 | 3 | 0 |
+| 200 | [İbrahim Safi](sanatcilar/ibrahim-safi.md) | 1898, Nahçıvan [1] – 1983 [1][3] | **22** | (IV · Gelişen) ön puan | %33 | 9 | 5 | 8 | 0 | 0 |
+| 201 | [Hakan Gürsoytrak](sanatcilar/hakan-gursoytrak.md) | 1963 [1] | **22** | (IV · Gelişen) ön puan | %27 | 8 | 0 | 4 | 10 | 0 |
+| 202 | [Şükrü Erdiren](sanatcilar/sukru-erdiren.md) | 1914, Yozgat [3], [4] – 1991 [4] | **22** | (IV · Gelişen) ön puan | %60 | 5 | 5 | 8 | 4 | 0 |
+| 203 | [Memduh Kuzay](sanatcilar/memduh-kuzay.md) | 1957, Kayseri | **21** | (IV · Gelişen) ön puan | %40 | 13 | 3 | 1 | 0 | 4 |
+| 204 | [Özgür Eryılmaz](sanatcilar/ozgur-eryilmaz.md) | 1972, Torul [1] | **21** | (IV · Gelişen) ön puan | %40 | 9 | 7 | 0 | 0 | 5 |
+| 205 | [Adnan Varınca](sanatcilar/adnan-varinca.md) | 1918, İstanbul [1] – 2014, İstanbul [1] | **21** | (IV · Gelişen) ön puan | %33 | 13 | 4 | 4 | 0 | 0 |
+| 206 | [Canan Tolon](sanatcilar/canan-tolon.md) | 1955, İstanbul [1] | **21** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 0 | 3 | 0 |
+| 207 | [Refik Fazıl Epikman](sanatcilar/refik-epikman.md) | Doğrulanacak – Doğrulanacak | **21** | (IV · Gelişen) ön puan | %27 | 6 | 0 | 9 | 6 | 0 |
+| 208 | [Namık İsmail](sanatcilar/namik-ismail.md) | 1890, Samsun [1] – 1935 [1] | **21** | (IV · Gelişen) ön puan | %33 | 7 | 2 | 7 | 5 | 0 |
+| 209 | [İrfan Okan](sanatcilar/irfan-okan.md) | 1960, İzmir [1] | **21** | (IV · Gelişen) ön puan | %27 | 11 | 8 | 2 | 0 | 0 |
+| 210 | [İhap Hulusi Görey](sanatcilar/ihap-hulusi-gorey.md) | 28 Kasım 1898, Kahire [1], [3] – 27 Mart 1986, İstanbul [1], [3] | **21** | (IV · Gelişen) ön puan | %40 | 5 | 6 | 0 | 10 | 0 |
+| 211 | [Serdar Dartar](sanatcilar/serdar-dartar.md) | 1987, Erzincan [1] | **21** | (IV · Gelişen) ön puan | %40 | 11 | 4 | 2 | 1 | 3 |
+| 212 | [Altan Çelem](sanatcilar/altan-celem.md) | 1969, Mülheim (Almanya) | **20** | (IV · Gelişen) ön puan | %40 | 7 | 7 | 3 | 0 | 3 |
+| 213 | [Alev Özas](sanatcilar/alev-ozas.md) | 1977, İstanbul (⚠ galeri beyanı (CV)) | **20** | (IV · Gelişen) ön puan | %33 | 6 | 7 | 0 | 0 | 7 |
+| 214 | [Mehmet Uygun](sanatcilar/mehmet-uygun.md) | 1964 [1] | **20** | (IV · Gelişen) ön puan | %40 | 11 | 4 | 0 | 0 | 5 |
+| 215 | [Ahmet Yeşil](sanatcilar/ahmet-yesil.md) | 1954, Mersin [1] | **20** | (IV · Gelişen) ön puan | %40 | 0 | 7 | 8 | 0 | 5 |
+| 216 | [Şefik Bursalı](sanatcilar/sefik-bursali.md) | 1903, Bursa [1] – 1990 [1] | **20** | (IV · Gelişen) ön puan | %27 | 11 | 4 | 5 | 0 | 0 |
+| 217 | [Balkan Naci İslimyeli](sanatcilar/balkan-naci-islimyeli.md) | 1947, Adapazarı [1] – 2022 [3] | **20** | (IV · Gelişen) ön puan | %33 | 14 | 0 | 4 | 2 | 0 |
+| 218 | [İsmet Doğan](sanatcilar/ismet-dogan.md) | 1957, Adıyaman [1] | **20** | (IV · Gelişen) ön puan | %27 | 11 | 9 | 0 | 0 | 0 |
+| 219 | [İlhan Koman](sanatcilar/ilhan-koman.md) | 17 Haziran 1921 [1] – 30 Aralık 1986 [1] | **20** | (IV · Gelişen) ön puan | %27 | 3 | 10 | 7 | 0 | 0 |
+| 220 | [Tanju Demirci](sanatcilar/tanju-demirci.md) | 1961, Keşan [1] | **20** | (IV · Gelişen) ön puan | %27 | 10 | 5 | 5 | 0 | 0 |
+| 221 | [Antonio Cosentino](sanatcilar/antonio-cosentino.md) | Eksik | **20** | (IV · Gelişen) ön puan | %27 | 4 | 16 | 0 | 0 | 0 |
+| 222 | [Haşim Nur Gürel](sanatcilar/hasim-nur-gurel.md) | 1948, İstanbul [1] – Eksik: Artam künyesi 2022 diyor; Elgiz Müzesi 2023’te anma sergisi açtı [2] | **20** | (IV · Gelişen) ön puan | %20 | 0 | 16 | 0 | 4 | 0 |
+| 223 | [Habip Aydoğdu](sanatcilar/habip-aydogdu.md) | 1952, Aydoğmuş köyü, Konya [2] | **20** | (IV · Gelişen) ön puan | %20 | 6 | 14 | 0 | 0 | 0 |
+| 224 | [Arzu Başaran](sanatcilar/arzu-basaran.md) | 1963, İstanbul [1] | **20** | (IV · Gelişen) ön puan | %33 | 11 | 5 | 4 | 0 | 0 |
+| 225 | [Nadide Akdeniz](sanatcilar/nadide-akdeniz.md) | 1945, Bor, Niğde [1] (bir fuar sayfası 1954 diyor; TCF ve Artam 1945) | **20** | (IV · Gelişen) ön puan | %33 | 7 | 9 | 4 | 0 | 0 |
+| 226 | [Ramazan Bayrakoğlu](sanatcilar/ramazan-bayrakoglu.md) | 1966, Balıkesir [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 9 | 7 | 4 | 0 | 0 |
+| 227 | [Saim Erken](sanatcilar/saim-erken.md) | 1965, Bilecik [2], [3] – eksik | **20** | (IV · Gelişen) ön puan | %40 | 5 | 6 | 5 | 4 | 0 |
+| 228 | [Mesrur İzzet (Durum)](sanatcilar/mesrur-izzet.md) | 6 Mayıs 1873, Bosna-Hersek [1], [2] – 18 Aralık 1952 [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 8 | 0 | 3 | 9 | 0 |
+| 229 | [Fahri Kaptan](sanatcilar/fahri-kaptan.md) | 1857 (Topallı soru işaretiyle) [1], [2] – 1917 [1], [2] | **20** | (IV · Gelişen) ön puan | %33 | 6 | 0 | 7 | 7 | 0 |
+| 230 | [Şevket Sönmez](sanatcilar/sevket-sonmez.md) | 1978, Plovdiv (Bulgaristan) | **20** | (IV · Gelişen) ön puan | %33 | 8 | 10 | 0 | 0 | 2 |
+| 231 | [Erdal Alantar](sanatcilar/erdal-alantar.md) | 29 Ocak 1932, İstanbul [1] – 2014 [1] | **19** | (V · İzleme) ön puan | %40 | 0 | 9 | 2 | 3 | 5 |
+| 232 | [Claire Arkas](sanatcilar/claire-arkas.md) | 1978, İzmir [1] | **19** | (V · İzleme) ön puan | %40 | 10 | 5 | 0 | 0 | 4 |
+| 233 | [Hasan Kavruk](sanatcilar/hasan-kavruk.md) | 1919, Akseki – Doğrulanacak | **19** | (V · İzleme) ön puan | %47 | 10 | 3 | 0 | 2 | 4 |
+| 234 | [Muhittin Sebati](sanatcilar/muhittin-sebati.md) | 1901, Amasya [1] – 1932, İstanbul, Haydarpaşa Hastanesi [1] | **19** | (V · İzleme) ön puan | %27 | 13 | 0 | 0 | 6 | 0 |
+| 235 | [Ertuğrul Ateş](sanatcilar/ertugrul-ates.md) | 1954, Adana [1] | **19** | (V · İzleme) ön puan | %33 | 8 | 8 | 0 | 0 | 3 |
+| 236 | [Remzi İren](sanatcilar/remzi-iren.md) | 1943, Tokat [1] | **19** | (V · İzleme) ön puan | %33 | 8 | 4 | 1 | 0 | 6 |
+| 237 | [Ursula Soltermann Katipoğlu](sanatcilar/ursula-katipoglu.md) | İsviçre, Valais; yıl eksik [1] | **19** | (V · İzleme) ön puan | %40 | 7 | 8 | 0 | 0 | 4 |
+| 238 | [Ahu Akgün](sanatcilar/ahu-akgun.md) | Doğrulanacak | **19** | (V · İzleme) ön puan | %33 | 8 | 5 | 3 | 0 | 3 |
+| 239 | [Mithat Şen](sanatcilar/mithat-sen.md) | 1957 [1][2] | **19** | (V · İzleme) ön puan | %27 | 8 | 9 | 0 | 2 | 0 |
+| 240 | [Bedri Baykam](sanatcilar/bedri-baykam.md) | 1957 (İstanbul Modern sayfası; doğum yeri kaynakta yok) | **19** | (V · İzleme) ön puan | %27 | 6 | 9 | 4 | 0 | 0 |
+| 241 | [Nevin Çokay](sanatcilar/nevin-cokay.md) | 1930, İstanbul [1] | **19** | (V · İzleme) ön puan | %27 | 8 | 8 | 3 | 0 | 0 |
+| 242 | [Faruk Cimok](sanatcilar/faruk-cimok.md) | 1956, Reyhanlı, Hatay [1] | **19** | (V · İzleme) ön puan | %27 | 11 | 5 | 3 | 0 | 0 |
+| 243 | [Kadir Akyol](sanatcilar/kadir-akyol.md) | Çelişkili: 1984, Mardin [1]; 1990 [2]. Artam künyesi 1984. | **19** | (V · İzleme) ön puan | %40 | 8 | 9 | 2 | 0 | 0 |
+| 244 | [Sultan Adler (Sultan Acar)](sanatcilar/sultan-adler.md) | 1975, Bremen [1], [2], [3] | **19** | (V · İzleme) ön puan | %47 | 10 | 7 | 0 | 2 | 0 |
+| 245 | [Behruz Kuul](sanatcilar/behruz-kuul.md) | 23 Şubat 1988, Zeynəddin köyü, Babek rayonu, Nahçıvan [1] | **19** | (V · İzleme) ön puan | %47 | 5 | 7 | 0 | 1 | 6 |
+| 246 | [Ünsal Toker](sanatcilar/unsal-toker.md) | 1933, Kırklareli [1], [2] – eksik | **19** | (V · İzleme) ön puan | %47 | 7 | 5 | 3 | 4 | 0 |
+| 247 | [Cevdet Batur](sanatcilar/cevdet-batur.md) | eksik – eksik | **19** | (V · İzleme) ön puan | %40 | 4 | 5 | 7 | 3 | 0 |
+| 248 | [Ratip Aşir Acudoğu](sanatcilar/ratip-asir-acudogu.md) | 1897 [1] – 1957 [1] | **19** | (V · İzleme) ön puan | %40 | 9 | 0 | 5 | 5 | 0 |
+| 249 | [Mehmet Pesen](sanatcilar/mehmet-pesen.md) | 1923, İstanbul [1] – 2012 [1] | **18** | (V · İzleme) ön puan | %27 | 9 | 0 | 0 | 6 | 3 |
+| 250 | [Yusuf Katipoğlu](sanatcilar/yusuf-katipoglu.md) | 1941, Trabzon [1][2] – 4 Kasım 2018 [2]; cenazesi Kuzguncuk'tan Trabzon'a götürüldü [2] | **18** | (V · İzleme) ön puan | %40 | 9 | 5 | 0 | 0 | 4 |
+| 251 | [Yusuf Bilge](sanatcilar/yusuf-bilge.md) | 1959, Edremit [1] | **18** | (V · İzleme) ön puan | %33 | 11 | 2 | 0 | 1 | 4 |
+| 252 | [Sabiha Rüştü Bozcalı](sanatcilar/sabiha-bozcali.md) | 1904 [1] – 1998 [1] | **18** | (V · İzleme) ön puan | %27 | 8 | 6 | 4 | 0 | 0 |
+| 253 | [Nedret Sekban](sanatcilar/nedret-sekban.md) | 1953, Trabzon [1] | **18** | (V · İzleme) ön puan | %33 | 11 | 2 | 0 | 2 | 3 |
+| 254 | [Nevzat Akoral](sanatcilar/nevzat-akoral.md) | 1926, Manisa [1] – 2016 [1] | **18** | (V · İzleme) ön puan | %27 | 14 | 0 | 4 | 0 | 0 |
+| 255 | [Temür Köran](sanatcilar/temur-koran.md) | 1960, Şanlıurfa [1] | **18** | (V · İzleme) ön puan | %20 | 8 | 6 | 4 | 0 | 0 |
+| 256 | [Ebru Uygun](sanatcilar/ebru-uygun.md) | 1974, İstanbul [1] | **18** | (V · İzleme) ön puan | %33 | 3 | 12 | 3 | 0 | 0 |
+| 257 | [Bünyamin Özgültekin](sanatcilar/bunyamin-ozgultekin.md) | eksik – eksik | **18** | (V · İzleme) ön puan | %40 | 2 | 7 | 4 | 5 | 0 |
+| 258 | [Didem Erbaş](sanatcilar/didem-erbas.md) | 1985, İstanbul [1] | **17** | (V · İzleme) ön puan | %40 | 9 | 6 | 2 | 0 | 0 |
+| 259 | [Bihrat Mavitan](sanatcilar/bihrat-mavitan.md) | 1948, Gavur (İzmir) [1] | **17** | (V · İzleme) ön puan | %33 | 11 | 2 | 1 | 0 | 3 |
+| 260 | [Engin Korkmaz](sanatcilar/engin-korkmaz.md) | 1972, Erzurum [1] | **17** | (V · İzleme) ön puan | %33 | 10 | 3 | 1 | 0 | 3 |
+| 261 | [Fahri Sümer](sanatcilar/fahri-sumer.md) | 1942, Bozüyük [1] | **17** | (V · İzleme) ön puan | %27 | 11 | 3 | 0 | 0 | 3 |
+| 262 | [Burcu Perçin](sanatcilar/burcu-percin.md) | 1979, Ankara [1] | **17** | (V · İzleme) ön puan | %27 | 8 | 5 | 4 | 0 | 0 |
+| 263 | [Resul Aytemür](sanatcilar/resul-aytemur.md) | 1951, Malatya [1] | **17** | (V · İzleme) ön puan | %27 | 8 | 7 | 2 | 0 | 0 |
+| 264 | [Pindaros Platonidis](sanatcilar/pindaros-platonidis.md) | 1914 [1]; İstanbul doğumlu [5] – 1988 [1]; Atina’da öldü [5] | **17** | (V · İzleme) ön puan | %33 | 2 | 7 | 0 | 8 | 0 |
+| 265 | [Halis Efe Saral](sanatcilar/halis-efe-saral.md) | 1996, Bursa [1], [2] | **17** | (V · İzleme) ön puan | %33 | 6 | 7 | 0 | 1 | 3 |
+| 266 | [Gülay Yüksel](sanatcilar/gulay-yuksel.md) | 1951 [1], [2] | **17** | (V · İzleme) ön puan | %40 | 8 | 4 | 0 | 2 | 3 |
+| 267 | [Ender Dandul](sanatcilar/ender-dandul.md) | 1955 [1], [2] | **17** | (V · İzleme) ön puan | %40 | 6 | 7 | 0 | 1 | 3 |
+| 268 | [Adil Salih](sanatcilar/adil-salih.md) | 1964 ya da 1965, Trabzon [1], [2] | **17** | (V · İzleme) ön puan | %33 | 2 | 4 | 7 | 1 | 3 |
+| 269 | [Nur Koçak](sanatcilar/nur-kocak.md) | 1941 [1] – eksik | **17** | (V · İzleme) ön puan | %33 | 8 | 2 | 0 | 7 | 0 |
+| 270 | [İbrahim Özsözgün](sanatcilar/ibrahim-ozsozgun.md) | 1994, Diyarbakır [1][2] | **16** | (V · İzleme) ön puan | %27 | 7 | 3 | 4 | 0 | 2 |
+| 271 | [Mahir Güven](sanatcilar/mahir-guven.md) | 1958, İstanbul [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 2 | 3 | 0 | 3 |
+| 272 | [Dilek Demirci](sanatcilar/dilek-demirci.md) | 1957, Kayseri [1] | **16** | (V · İzleme) ön puan | %27 | 11 | 2 | 0 | 0 | 3 |
+| 273 | [Emin Mete Erdoğan](sanatcilar/emin-mete-erdogan.md) | 1982, İstanbul [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 7 | 0 | 1 | 0 |
+| 274 | [Nejat Satı](sanatcilar/nejat-sati.md) | 1982, İzmir [1] | **16** | (V · İzleme) ön puan | %27 | 8 | 8 | 0 | 0 | 0 |
+| 275 | [Kemal Seyhan](sanatcilar/kemal-seyhan.md) | 1960, Kayseri [1] | **16** | (V · İzleme) ön puan | %27 | 4 | 8 | 4 | 0 | 0 |
+| 276 | [Şükrü Karakuş](sanatcilar/sukru-karakus.md) | 1956, Malatya [1] | **16** | (V · İzleme) ön puan | %20 | 8 | 8 | 0 | 0 | 0 |
+| 277 | [Leyla Afacan Kodaman](sanatcilar/leyla-afacan-kodaman.md) | Trabzon (yıl yok) [2] | **16** | (V · İzleme) ön puan | %40 | 9 | 2 | 0 | 1 | 4 |
+| 278 | [Sadık Göktuna](sanatcilar/sadik-goktuna.md) | 1876, Vidin [1] – 1951 [1] | **16** | (V · İzleme) ön puan | %27 | 3 | 6 | 0 | 7 | 0 |
+| 279 | [Burhan Yıldırım](sanatcilar/burhan-yildirim.md) | eksik – eksik | **16** | (V · İzleme) ön puan | %33 | 0 | 8 | 0 | 5 | 3 |
+| 280 | [Nüzhet İslimyeli](sanatcilar/nuzhet-islimyeli.md) | 1913, Mudanya [1] – 6 Mart 2005, Ankara [1] | **16** | (V · İzleme) ön puan | %40 | 4 | 4 | 1 | 7 | 0 |
+| 281 | [Kristin Saleri](sanatcilar/kristin-saleri.md) | Doğrulanacak, İstanbul – Doğrulanacak | **15** | (V · İzleme) ön puan | %40 | 3 | 5 | 0 | 2 | 5 |
+| 282 | [Elif Özen](sanatcilar/elif-ozen.md) | 1987, İzmir [1] | **15** | (V · İzleme) ön puan | %33 | 7 | 5 | 2 | 1 | 0 |
+| 283 | [Turgut Zaim](sanatcilar/turgut-zaim.md) | 1906 [1] – 1974 [1] | **15** | (V · İzleme) ön puan | %33 | 10 | 0 | 3 | 2 | 0 |
+| 284 | [Arif Bedii Kaptan](sanatcilar/arif-kaptan.md) | 1906, İstanbul [1] – 1979 [1] | **15** | (V · İzleme) ön puan | %33 | 8 | 2 | 3 | 2 | 0 |
+| 285 | [Mahmut Cûda](sanatcilar/mahmut-cuda.md) | Doğrulanacak – Doğrulanacak | **15** | (V · İzleme) ön puan | %20 | 6 | 0 | 0 | 9 | 0 |
+| 286 | [Zühtü Müridoğlu](sanatcilar/zuhtu-muridoglu.md) | 1906, İstanbul [1] – 1992, İstanbul [1] | **15** | (V · İzleme) ön puan | %20 | 15 | 0 | 0 | 0 | 0 |
+| 287 | [Maide Bulak](sanatcilar/maide-bulak.md) | 1973, İstanbul [1] | **15** | (V · İzleme) ön puan | %20 | 8 | 5 | 2 | 0 | 0 |
+| 288 | [Cem Sağbil](sanatcilar/cem-sagbil.md) | 1958, Kandilli, Zonguldak [1][2] | **15** | (V · İzleme) ön puan | %33 | 10 | 4 | 1 | 0 | 0 |
+| 289 | [Atilla Galip Pınar](sanatcilar/atilla-galip-pinar.md) | 1978, Ankara [2] | **15** | (V · İzleme) ön puan | %27 | 8 | 5 | 2 | 0 | 0 |
+| 290 | [Seher Uysal](sanatcilar/seher-uysal.md) | 1983 [2], [3] | **15** | (V · İzleme) ön puan | %27 | 9 | 6 | 0 | 0 | 0 |
+| 291 | [Güler Genç Erol](sanatcilar/guler-genc-erol.md) | Rize (yıl yok) [3], [6] | **15** | (V · İzleme) ön puan | %27 | 8 | 4 | 0 | 0 | 3 |
+| 292 | [Hale Hülya Nurol](sanatcilar/hale-nurol.md) | eksik | **15** | (V · İzleme) ön puan | %33 | 0 | 5 | 6 | 0 | 4 |
+| 293 | [Muammer Durmuş](sanatcilar/muammer-durmus.md) | 1944, Uşak [1], [2] – eksik | **15** | (V · İzleme) ön puan | %33 | 4 | 7 | 0 | 4 | 0 |
+| 294 | [Sezai Kara](sanatcilar/sezai-kara.md) | eksik – eksik | **15** | (V · İzleme) ön puan | %33 | 0 | 4 | 7 | 1 | 3 |
+| 295 | [Uğur Mine Tamay](sanatcilar/ugur-mine-tamay.md) | Doğrulanacak | **14** | (V · İzleme) ön puan | %27 | 3 | 8 | 0 | 0 | 3 |
+| 296 | [Merve Vural](sanatcilar/merve-vural.md) | 1989, İstanbul [1] | **14** | (V · İzleme) ön puan | %27 | 7 | 4 | 3 | 0 | 0 |
+| 297 | [Şenol Yorozlu](sanatcilar/senol-yorozlu.md) | 1950, Trabzon [1] | **14** | (V · İzleme) ön puan | %20 | 8 | 4 | 2 | 0 | 0 |
+| 298 | [Nihat Evren Derman](sanatcilar/nihat-evren-derman.md) | 1981, İstanbul [1] | **14** | (V · İzleme) ön puan | %20 | 8 | 6 | 0 | 0 | 0 |
+| 299 | [Erdal Duman](sanatcilar/erdal-duman.md) | 1976, Hof, Almanya [1] | **14** | (V · İzleme) ön puan | %27 | 8 | 6 | 0 | 0 | 0 |
+| 300 | [Serdar Acar](sanatcilar/serdar-acar.md) | 1992, İstanbul [1], [2] | **14** | (V · İzleme) ön puan | %27 | 8 | 5 | 1 | 0 | 0 |
+| 301 | [Sinem Kaya](sanatcilar/sinem-kaya.md) | 1985, İstanbul [1] | **14** | (V · İzleme) ön puan | %27 | 9 | 2 | 3 | 0 | 0 |
+| 302 | [Fausto Zonaro](sanatcilar/fausto-zonaro.md) | 18 Eylül 1854, Masi (Padova) [1], [2] – 19 Temmuz 1929, Sanremo [1], [2] | **14** | (V · İzleme) ön puan | %27 | 4 | 4 | 0 | 6 | 0 |
+| 303 | [Yücel Dönmez](sanatcilar/yucel-donmez.md) | eksik (yalnız galeri kaynaklarında 1946 ya da 1956, Kars; Artam 1956) | **14** | (V · İzleme) ön puan | %33 | 0 | 5 | 0 | 9 | 0 |
+| 304 | [Rahim Ekiz](sanatcilar/rahim-ekiz.md) | 1955, Samsun (galeri beyanı) [1] – 25 Mayıs 1987 (galeri beyanı) [1] | **14** | (V · İzleme) ön puan | %33 | 5 | 3 | 1 | 1 | 4 |
+| 305 | [Bedia Güleryüz](sanatcilar/bedia-guleryuz.md) | 1908 [1] – 1991 [1] | **14** | (V · İzleme) ön puan | %33 | 8 | 2 | 0 | 4 | 0 |
+| 306 | [Hale Tenger](sanatcilar/hale-tenger.md) | eksik – eksik | **14** | (V · İzleme) ön puan | %27 | 0 | 9 | 0 | 5 | 0 |
+| 307 | [Necdet Kalay](sanatcilar/necdet-kalay.md) | 1932, İstanbul | **14** | (V · İzleme) ön puan | %27 | 6 | 4 | 1 | 0 | 3 |
+| 308 | [Oya Zaim Katoğlu](sanatcilar/oya-zaim-katoglu.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 0 | 0 | 0 | 7 | 6 |
+| 309 | [Hüseyin Bilişik](sanatcilar/huseyin-bilisik.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 0 | 5 | 0 | 3 | 5 |
+| 310 | [Güzin Duran](sanatcilar/guzin-duran.md) | 1898 [1] – 1981 [1] | **13** | (V · İzleme) ön puan | %20 | 7 | 0 | 0 | 6 | 0 |
+| 311 | [Aka Gündüz Temur](sanatcilar/aka-gunduz-temur.md) | 1941, Malatya [1] – eksik | **13** | (V · İzleme) ön puan | %27 | 7 | 3 | 0 | 0 | 3 |
+| 312 | [Şeref Bigalı](sanatcilar/seref-bigali.md) | 31 Ekim 1925, Bergama (Göçeyli) [1][2] – 2005 [2] | **13** | (V · İzleme) ön puan | %20 | 11 | 0 | 0 | 2 | 0 |
+| 313 | [Hasan Hulusi Mercan](sanatcilar/hulusi-mercan.md) | 1913, Söğüt [1] – 1988 [1] | **13** | (V · İzleme) ön puan | %20 | 11 | 2 | 0 | 0 | 0 |
+| 314 | [Hakan Özdil](sanatcilar/hakan-ozdil.md) | 1983, İstanbul [1] | **13** | (V · İzleme) ön puan | %33 | 4 | 5 | 0 | 0 | 4 |
+| 315 | [Vedat Hazneci](sanatcilar/vedat-hazneci.md) | 1949, Merzifon [1], [2] – eksik | **13** | (V · İzleme) ön puan | %33 | 4 | 3 | 0 | 0 | 6 |
+| 316 | [Fahir Aksoy](sanatcilar/fahir-aksoy.md) | İstanbul; yıl kaynaklarda 1914, 1916 ya da 17 Mart 1917 [1], [2] – eksik | **13** | (V · İzleme) ön puan | %27 | 0 | 7 | 0 | 6 | 0 |
+| 317 | [Hüseyin Zekâi Paşa](sanatcilar/huseyin-zekai-pasa.md) | 1860, Üsküdar [1] – eksik | **13** | (V · İzleme) ön puan | %27 | 4 | 2 | 0 | 7 | 0 |
+| 318 | [Raşit Altun](sanatcilar/rasit-altun.md) | Doğrulanacak | **13** | (V · İzleme) ön puan | %27 | 6 | 3 | 0 | 0 | 4 |
+| 319 | [Bubi](sanatcilar/bubi.md) | Doğrulanacak | **12** | (V · İzleme) ön puan | %27 | 0 | 6 | 0 | 2 | 4 |
+| 320 | [Birol Kutadgu](sanatcilar/birol-kutadgu.md) | eksik | **12** | (V · İzleme) ön puan | %20 | 0 | 9 | 0 | 0 | 3 |
+| 321 | [Sadık Arı](sanatcilar/sadik-ari.md) | 1989, Akhisar (Manisa) [1] | **12** | (V · İzleme) ön puan | %20 | 6 | 6 | 0 | 0 | 0 |
+| 322 | [Adil Doğançay](sanatcilar/adil-dogancay.md) | 1900, İstanbul [1] – 1990 [1] | **12** | (V · İzleme) ön puan | %27 | 0 | 10 | 0 | 2 | 0 |
+| 323 | [Onur Gülfidan](sanatcilar/onur-gulfidan.md) | 1974, İstanbul [1] | **12** | (V · İzleme) ön puan | %27 | 8 | 4 | 0 | 0 | 0 |
+| 324 | [Cemil Eren](sanatcilar/cemil-eren.md) | 1927 (Artam künyesi; bağımsız kaynakla doğrulanacak) – 2016 (Artam künyesi; doğrulanacak) | **12** | (V · İzleme) ön puan | %20 | 0 | 5 | 7 | 0 | 0 |
+| 325 | [Alp Bartu](sanatcilar/alp-bartu.md) | 1947, Manisa [1], [2] | **12** | (V · İzleme) ön puan | %27 | 6 | 3 | 0 | 0 | 3 |
+| 326 | [M. Erol Çatal](sanatcilar/erol-catal.md) | 1935, Osmancık (Çorum) [1], [2] | **12** | (V · İzleme) ön puan | %47 | 1 | 6 | 0 | 1 | 4 |
+| 327 | [Yusuf Tarım](sanatcilar/yusuf-tarim.md) | 13 Ocak 1959, Rize (galeri beyanı) [1] | **12** | (V · İzleme) ön puan | %40 | 0 | 4 | 2 | 1 | 5 |
+| 328 | [Binnur Yücebaş](sanatcilar/binnur-yucebas.md) | 1980, Niğde (galeri beyanı) [1] | **12** | (V · İzleme) ön puan | %27 | 4 | 4 | 0 | 0 | 4 |
+| 329 | [Hüsnü Koldaş](sanatcilar/husnu-koldas.md) | 1949 [1] – eksik | **12** | (V · İzleme) ön puan | %33 | 0 | 5 | 2 | 5 | 0 |
+| 330 | [Fatih Urunç](sanatcilar/fatih-urunc.md) | 1966 [1], [2] – 2012 [1] | **12** | (V · İzleme) ön puan | %27 | 0 | 3 | 0 | 4 | 5 |
 | 331 | [Ruken Adıbelli](sanatcilar/ruken-adibelli.md) | 1980, Elazığ | **11** | (V · İzleme) ön puan | %13 | 7 | 4 | 0 | 0 | 0 |
 | 332 | [Harun Antakyalı](sanatcilar/harun-antakyali.md) | Doğrulanacak | **11** | (V · İzleme) ön puan | %27 | 0 | 3 | 0 | 0 | 8 |
 | 333 | [Buğra Erol](sanatcilar/bugra-erol.md) | 1986, Adana [1] | **11** | (V · İzleme) ön puan | %27 | 6 | 3 | 2 | 0 | 0 |
