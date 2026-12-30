@@ -4,7 +4,7 @@ dogum: "1840/41 (1256), İstanbul, Şehremini"
 olum: "1908"
 disiplin: "resim"
 kabul: "K3 (otorite)"
-puan: 14
+puan: 15
 kademe: "(V · İzleme) ön puan"
 veri_kapsami: 27
 son_guncelleme: "2026-10-23"
@@ -15,7 +15,7 @@ guven: "taslak"
 
 | Puan | Kademe | Veri kapsamı | Kabul |
 |---|---|---|---|
-| **14 / 100** | (V · İzleme) ön puan | %27 | K3 (otorite): saray yaveri asker ressam; Millî Saraylar koleksiyonunda ‘Kulları Ziya’ imzalı eserler ona atfedilir [1], [2]. |
+| **15 / 100** | (V · İzleme) ön puan | %27 | K3 (otorite): saray yaveri asker ressam; Millî Saraylar koleksiyonunda ‘Kulları Ziya’ imzalı eserler ona atfedilir [1], [2]. |
 
 ## 1. Künye ve Biyografi
 
@@ -32,6 +32,7 @@ guven: "taslak"
 - Varna kumandanlığı; Rus savaşından sonra miralay, Petersburg büyükelçiliğinde askerî ataşe [1].
 - Mirlivalıkta 3. ve 1. Erkân-ı Harp şubelerinde müdürlük; 1896-97’de ferik, 4. Ordu’ya atandı, 1908’e dek bu görevde kaldı [1].
 - 1908: Emekli olup İstanbul’a dönerken yolda hastalandı, bir hafta sonra öldü [1].
+- Millî Mecmua 1924 ‘Türk Ressamları’ dizisine göre sarayda Ayvazovski ile birlikte çalıştı [3].
 
 ## 2. Akım ve Sanat Tarihi Bağlamı
 
@@ -84,20 +85,21 @@ Doldurulacak. Merkez kavramlar, ilişkili düşünürler ve sanatçının kendi 
 | c1 | Türkiye'deki müze koleksiyonları | 6 / 8 | Millî Saraylar, imzayla atfedilen eserler |
 | c2 | Yurtdışındaki müze koleksiyonları | 0 / 7 | *eksik* |
 | c3 | Ödüller | 0 / 5 | *eksik* |
-| **D · Sanat tarihindeki konum** | | **5 / 15** | |
+| **D · Sanat tarihindeki konum** | | **6 / 15** | |
 | d1 | Grup / akım kurucusu, kuşak temsilcisi | 3 / 8 | Yaver ressamlar kuşağı |
-| d2 | Akademik yayın, tez, monografi, müze | 2 / 7 | Özyiğit 2021 bölümü |
+| d2 | Akademik yayın, tez, monografi, müze | 3 / 7 | Özyiğit 2021 bölümü, Millî Mecmua 1924 |
 | **E · Piyasa görünürlüğü** | | **0 / 25** | |
 | e1 | Türk müzayedeleri | 0 / 8 | *eksik* |
 | e2 | Uluslararası müzayedeler | 0 / 7 | *eksik* |
 | e3 | Fiyat seviyesi (doğrulanmış) | 0 / 6 | *eksik* |
 | e4 | Güncel galeri temsili | 0 / 4 | *eksik* |
-| | **Toplam** | **14 / 100** | Veri kapsamı %27 |
+| | **Toplam** | **15 / 100** | Veri kapsamı %27 |
 
 ## 8. Kaynakça
 
 1. [1] Halil Özyiğit, "İlk Devir Türk Ressamlarından Bir Kesit ve Resim Sanatına Katkıları", Belgi 22 (2021), s.879-905, Yusuf Ziya Paşa bölümü s.888-889. https://dergipark.org.tr/tr/download/article-file/1639909
 2. [2] Gülsen Sevinç Kaya ve Ümit Kılınç, "Millî Saraylar Resim Müzesi Yaver Ressamlar...", Millî Saraylar 24 (2023), s.150-191. https://dergipark.org.tr/tr/download/article-file/3124342
+3. [3] Şehabeddin [Uzluk], ‘Türk Ressamları’ dizisi, Millî Mecmua, 1924; yeni yazıyla: Muzaffer Çandır, Millî Mecmua (1-50. Sayılar) İnceleme ve Seçilmiş Metinler, yüksek lisans tezi, Cumhuriyet Üniversitesi.
 
 ## 9. Açık Sorular
 
